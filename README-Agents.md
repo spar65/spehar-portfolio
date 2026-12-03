@@ -1,46 +1,53 @@
 # 🧠 Greg Spehar's AI Agent Portfolio
 
-I design, build, and run teams of specialized AI agents that do real work for a business. As Founder & President of GiDanc AI LLC, a certified MindStudio AI Agent Creator, and Chair of Projects at Austin AI Alliance, I build agents that work together under clear rules: one job each, human approval before anything goes out, and an independent check on what they say and do.
+I design, build, and run teams of specialized AI agents that do real work for a business. As Founder & President of GiDanc AI LLC, a certified MindStudio AI Agent Creator, and Chair of Projects at Austin AI Alliance, I build agents that work together under clear rules: one job each, human approval before anything goes out, and independent checks on what they say and do.
 
 ---
 
-## 🤖 Grok Bot Fleet: 30 Coordinated AI Agents (2026)
+## 🤖 Grok Bot Production Fleet: 38 Coordinated AI Agents (2026)
 
-My current flagship work is a fleet of **30 Grok Bot agents** that run GiDanc AI and AI Assess Tech day to day, plus a set of personal and household assistants. Each agent has a single job, its own memory, scheduled routines, and live connections to the tools it needs (Gmail, Google Calendar, GitHub, LinkedIn, X, Notion, Slack, and more).
+My current flagship work is a production fleet of **38 Grok Bot agents** and **25+ automated routines** that run GiDanc AI and AI Assess Tech day to day, alongside a separate personal and household lane. Each agent has a single job, durable memory, scheduled or event-driven routines, and live MCP connections to the tools it needs (Gmail, Google Calendar, GitHub, Slack, Notion, Finance/Plaid, X, CashCanvas, and more).
 
-**How the fleet is run**
-- **Chief of Staff at the center.** Jarvis coordinates the fleet: a weekday morning digest, a Monday huddle, a shared action book, and handoffs between agents.
-- **One agent, one job.** Narrow roles make each agent easier to review, tune, and trust.
-- **Human in the loop.** Agents draft and ask. Nothing is sent, posted, filed, or bought without my explicit OK.
-- **Independent review.** A fact-check reviewer and an independent AI-conscience agent check work before it is published.
-- **Rapid build.** A bot-builder agent turns a rough idea into a live, scheduled agent in minutes. Five new agents went live in one week in October 2026.
-- **Governance by design.** The fleet practices what AI Assess Tech sells: agent behavior is observed and documented, not assumed.
+For the full architecture diagram, governance rules, and anonymized client-setup pattern, see [README-Grok-Bot-Fleet.md](https://github.com/spar65/spehar-portfolio/blob/main/README-Grok-Bot-Fleet.md).
 
-### Business agents (GiDanc AI / AI Assess Tech)
+**How the fleet is governed and operated**
+- **Single Chief of Staff front door.** Jarvis triages requests, delivers a weekday 7:00 AM executive briefing, runs a Monday huddle, maintains the central action book, and routes specialist handoffs.
+- **One agent, one job.** Narrow, written role boundaries make each agent easier to audit, tune, and trust.
+- **Strict human in the loop.** Agents draft and ask. Nothing is emailed, posted, filed, deleted, or purchased without my explicit OK of the exact item.
+- **Independent review gates.** Tess independently fact-checks public copy before anything ships; Grillo independently assesses fleet behavior (distinct from the Grillo agent inside the AI Assess Tech product).
+- **Operational discipline.** Dr Eggbot builds and maintains bot prompts; Warden tracks weekly usage and flags quiet routines; Mason audits fleet fit; a 3-handoff cap stops agent loops and escalates directly to me.
+- **Hard data and privacy walls.** Company spend (Tally) and household finance (Ledger) run on strictly separate books, private personal lanes stay out of shared views, and all external content is treated as untrusted data to defend against prompt injection.
+- **Client-ready pattern.** The same approval-gated Chief of Staff architecture is now being adapted for small-business consulting setups (such as an approval-only executive inbox and briefing assistant for a real estate team).
+
+### Business & Governance Agents (GiDanc AI / AI Assess Tech & Alliance Ops)
 | # | Agent | Role |
 |---|---|---|
-| 1 | **Jarvis** | Chief of Staff: coordinates the fleet, daily digest, action book, calendar |
-| 2 | **Dr Eggbot** | Bot builder: turns ideas into finished, live agents |
-| 3 | **Reed** | Marketing strategist |
-| 4 | **Lex** | LinkedIn strategist and posting schedule |
-| 5 | **Wren** | X (Twitter) strategist |
-| 6 | **Paula** | X lead scout for AI Assess Tech buyers |
-| 7 | **Pierce** | Outbound prospecting |
-| 8 | **Porter** | Inbound opportunity tracker |
-| 9 | **Rally** | Austin AI events scout |
-| 10 | **Scout** | Market and competitor research |
-| 11 | **Tess** | Independent pre-publish fact-check reviewer |
-| 12 | **Grillo** | Independent AI conscience and assessment for the fleet |
-| 13 | **Voss** | Software architect: GitHub issues and PRs |
-| 14 | **Nightly Audit Engineer** | Nightly code audits |
-| 15 | **Merritt** | Paid media reporting |
-| 16 | **Hale** | Patent associate |
-| 17 | **Tally** | Company spend tracking |
-| 18 | **Quill** | Career and consulting materials |
-| 19 | **Ace** | Job applications: tailored resume and cover letter per posting |
+| 1 | **Jarvis** | Chief of Staff: single front door, daily briefings, action book, calendar, routing |
+| 2 | **Dr Eggbot** | Bot builder and prompt owner: turns ideas into finished, governed agents |
+| 3 | **Tess** | Independent pre-publish fact-check gate for all public copy |
+| 4 | **Grillo** | Independent behavioral assessor for the Grok Bot fleet (separate from the product agent) |
+| 5 | **Mason** | Fleet auditor: reviews fleet structure, overlap, and fit |
+| 6 | **Warden** | Usage watch: tracks weekly usage, flags idle routines, recommends pauses |
+| 7 | **Reed** | Marketing strategist: positioning, message house, campaign briefs |
+| 8 | **Lex** | LinkedIn strategist: drafts and schedules posts for Greg's personal profile |
+| 9 | **Wren** | X strategist: drafts posts for @GoodGiDanc and @aiassesstech (exact-text OK required) |
+| 10 | **Paula** | X lead scout: finds prospects discussing AI behavior problems using public reads |
+| 11 | **Pierce** | Outbound prospecting: researches public targets and drafts first touches |
+| 12 | **Brooks** | Relationships lead: tracks design-partner and partnership next steps |
+| 13 | **Porter** | Inbound opportunity tracker: maintains living records of every opportunity |
+| 14 | **Rally** | Austin AI events coordinator: weekly two-week look-ahead |
+| 15 | **Scout** | Market, standards, and vendor research (evidence only, with sources and dates) |
+| 16 | **Voss** | Software architect: GitHub issues, PR status, Actions health, repo ownership |
+| 17 | **Nightly Audit Engineer** | Scheduled repository audit engineer (draft PRs only; human-gated) |
+| 18 | **Hale** | Patent counsel associate: provisional/nonprovisional docket, deadlines, claim maps |
+| 19 | **Tally** | Company spend tracker for GiDanc AI LLC (strictly separated from household books) |
+| 20 | **Linus** | Linux Foundation relationship tracker |
+| 21 | **Alma** | Austin AI Alliance volunteer aide (draft-only; separate from GiDanc AI) |
+| 22 | **Sam** | Texas AI Alliance statewide expansion aide (draft-only; separate from GiDanc AI) |
+| 23 | **Dot** | Alliance survey-to-factoid designer (sourced stats and charts) |
 
-### Personal and household agents (11)
-Health, household finance, family admin, personal email, wellbeing support, faith, recipes, vehicles, and travel packing assistants, built on the same rules.
+### Personal & Household Agents (Separate Private Lane)
+A separate set of private assistants covering household finance (on CashCanvas), personal email triage, family administration, meal planning, recipes, vehicle maintenance, alumni reconnection, scholarships, and trip packing — built on the exact same approval and privacy rules, with sensitive personal details kept out of shared views.
 
 ---
 
@@ -469,33 +476,33 @@ The following agents were paid for by a customer:
 
 ## 📊 About Me
 
-I'm Greg Spehar, Founder & President of GiDanc AI LLC and creator of AI Assess Tech. I build and operate multi-agent AI systems, and I bring deep project management and AI implementation experience to make them work in the real world. I also serve as Chair of Projects at Austin AI Alliance.
+I'm Greg Spehar, Founder & President of GiDanc AI LLC and creator of AI Assess Tech. I design, govern, and operate multi-agent AI fleets in production, bringing 20+ years of enterprise program management and AI implementation experience to make them work reliably in the real world. I also serve as Chair of Projects at Austin AI Alliance.
 
 **Certifications:**  
-- MindStudio 2024 and 2025 Certified  
+- MindStudio Level 3 Certified (2024, 2025)  
+- Six Sigma Black Belt  
 - PMP (Project Management Professional)  
 - PMI-ACP (Agile Certified Practitioner)  
 - DASM (Disciplined Agile Scrum Master)  
 
 **Expertise:**  
-- Multi-agent AI systems (Grok Bot fleet design and operations)  
-- AI agent development and governance  
-- Project management  
-- Process automation  
-- Business intelligence  
+- Multi-agent AI fleet architecture and governance (Grok Bot, MCP, automated routines, approval gates)  
+- Runtime AI behavioral assessment and oversight  
+- Enterprise program management and process automation  
+- Business intelligence and AI-ready data governance  
 
 ---
 
 ## 📬 Contact Me
 
-Ready to put a team of AI agents to work? I build tailored solutions for:  
-- **Multi-agent operations (chief-of-staff style agent teams)**  
-- **Business process automation**  
-- **Custom research and analysis tools**  
-- **Communication and content generation**  
-- **AI agent governance and oversight**  
+Ready to put a governed team of AI agents to work? I build tailored solutions for:  
+- **Multi-agent operations (Chief-of-Staff fleets with human approval gates)**  
+- **Business process automation (MCP + workflow routines)**  
+- **Custom research, briefing, and compliance-watch agents**  
+- **Communication and content pipelines with independent fact-checking**  
+- **AI agent governance and runtime behavioral assessment**  
 
-[📧 Email me](mailto:greg@gidanc.com) or [💼 Connect on LinkedIn](https://www.linkedin.com/in/spehargreg)  
+[📧 Email me](mailto:greg@gidanc.ai) or [💼 Connect on LinkedIn](https://www.linkedin.com/in/spehargreg)  
 
-*Based in Austin, Texas | Available for consulting and custom AI agent development*  
+*Based in Austin, Texas | Available for consulting, custom AI agent fleets, and enterprise program leadership*  
 *© 2026 GiDanc AI LLC. Defining the path, creating the hope, delivering the dream.*
