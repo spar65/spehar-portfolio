@@ -2,7 +2,7 @@
 
 Welcome to the Brand Management Tool (BMT), an enterprise-level content publishing and brand management system I built in GemStone/S Smalltalk. It is a multi-network platform where users manage accounts, publish content, earn tokens, support brands, and take part in certification-based voting. Its architecture (singleton patterns, a hierarchical object model, and a full testing framework) shows how Smalltalk can deliver scalable, maintainable solutions for complex domains involving financial transactions, content management, and user engagement.
 
-**Status:** [Proof of concept, built YEAR. Update: active / archived.]
+**Status:** Archived proof of concept.
 
 # BMT (Brand Management Tool): Detailed Project Overview
 
@@ -144,7 +144,7 @@ The system creates and manages a dedicated `BMT` symbol dictionary in GemStone f
 
 ## Current State & Development Notes
 
-The codebase is in active development, with:
+The proof-of-concept codebase is archived, with:
 - TODO comments marking planned features
 - Development vs Production environment controls
 - Broad test coverage
