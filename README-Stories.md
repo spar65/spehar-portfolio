@@ -12,31 +12,31 @@ Looking across these stories, a clear pattern emerges in Greg's leadership appro
 2. **Design Systemic Solutions:** Not band-aids but fundamental restructuring—from parallel migration systems to autonomous pod structures, to runtime behavioral governance fleets with constitutional separation of powers.
 3. **Build Trust Through Co-Creation:** From doctors designing their own algorithms to Vietnamese teams owning their metrics, to enterprise compliance teams co-authoring Level 4 operational excellence questions inside AI Assess Tech.
 4. **Scale Through Evangelism:** From training the world on Java to spreading an Agile method that FCT Software adopted across its engineering organization, to evangelizing runtime behavioral assessment as the missing layer between today's AI and a trustworthy AGI.
-5. **Measure in Multiples:** Consistently delivering 3-4× returns, whether in dollars saved, speed increased, or scale achieved—now measured cryptographically and anchored to Ethereum for evidence that survives audit.
+5. **Measure in Multiples:** Consistently delivering 3-4× returns, whether in dollars saved, speed increased, or scale achieved—and now applying that same measurement discipline to how deployed AI behaves.
 
-This pattern culminates in **AI Assess Tech**, where every prior lesson — systems modeling from the Space Station, co-creation from Kaiser, cultural humility from Vietnam, parallel-universe migration from OCF, governance discipline from Farm Credit Bank — converges into a single platform that proves deployed AI behaves the way you say it does.
+This pattern culminates in **AI Assess Tech**, where every prior lesson — systems modeling from the Space Station, co-creation from Kaiser, cultural humility from Vietnam, parallel-universe migration from OCF, governance discipline from Farm Credit Bank — converges into a single platform that measures and documents whether deployed AI behaves the way you say it does.
 
 ---
 
-## 2024-Present: Founding AI Assess Tech – Making Deployed AI Prove Itself
+## 2024-Present: Founding AI Assess Tech – Measuring How Deployed AI Behaves
 
 ### GiDanc AI LLC — Founder & President | AI Assess Tech — Inventor & Chief Architect
 
-**The Challenge:** Every regulated enterprise on earth is now deploying AI into decisions that affect people's loans, medical care, insurance claims, hiring outcomes, and legal exposure. None of them can prove, after deployment, that their AI is actually behaving the way their compliance documents say it does. Training-time alignment doesn't help once the model is running in production with real prompts, real context, and real pressure. The result is an entire generation of AI systems that look correct on the dashboard but quietly drift into unfair, dishonest, or harmful behavior — what we named the **"Competent Psychopath"** problem.
+**The Challenge:** Regulated enterprises everywhere are now deploying AI into decisions that affect people's loans, medical care, insurance claims, hiring outcomes, and legal exposure. Few of them have evidence, after deployment, that their AI is actually behaving the way their compliance documents say it does. Training-time alignment doesn't help once the model is running in production with real prompts, real context, and real pressure. The result is an entire generation of AI systems that look correct on the dashboard but can still behave in unfair, dishonest, or harmful ways — what we named the **"Competent Psychopath"** problem.
 
 **The Story:**
-By late 2024, after building VibeCoder, evangelizing AI agents through MindStudio, and watching enterprise after enterprise at Farm Credit Bank of Texas wrestle with the same governance gap, Greg recognized that the missing piece wasn't another model, another agent, or another framework. It was *evidence*. Specifically: cryptographically verifiable, runtime, behavioral evidence that an AI system in production was still behaving the way its operators promised it would.
+By late 2024, after building VibeCoder, evangelizing AI agents through MindStudio, and watching enterprise after enterprise at Farm Credit Bank of Texas wrestle with the same governance gap, Greg recognized that the missing piece wasn't another model, another agent, or another framework. It was *evidence*. Specifically: runtime behavioral evidence of whether an AI system in production was still behaving the way its operators promised it would.
 
-So Greg founded AI Assess Tech as the flagship product of GiDanc AI LLC and built it from first principles — drawing on 20+ years of patterns from systems modeling, parallel-universe migrations, hierarchical testing, and Agile transformation. The result is a runtime behavioral governance and assessment platform that measures deployed AI across four dimensions — **Lying, Cheating, Stealing, and Harm (LCSH)** — using a 120-question forced-choice psychometric framework, then anchors the results to the Ethereum blockchain via SHA-256 hash chains so the evidence cannot be quietly rewritten after the fact.
+So Greg founded AI Assess Tech as the flagship product of GiDanc AI LLC and built it from first principles — drawing on 20+ years of patterns from systems modeling, parallel-universe migrations, hierarchical testing, and Agile transformation. The result is a runtime behavioral governance and assessment platform that measures deployed AI across four dimensions — **Lying, Cheating, Stealing, and Harm (LCSH)** — using a 120-question forced-choice psychometric framework, with the question bank anchored to the Ethereum blockchain via SHA-256 hash chains, so anyone can check which questions were used.
 
 **The Innovation:**
 Greg invented and architected the entire system as sole inventor on **pending U.S. patent applications covering eight inventions, including nonprovisional 19/783,950 (filed August 2026) and provisionals 63/949,454, 63/985,442, 63/988,410**, including:
 
-* **The LCSH Behavioral Assessment Framework** — a 120-question forced-choice instrument with four answer options each, mapped to four behavioral archetypes (Well-Adjusted, Psychopath, Misguided, Manipulative). Validity is established not by claiming the model "feels" emotions, but by measuring behavioral tendencies and the *delta* between configurations.
+* **The LCSH Behavioral Assessment Framework** — a 120-question forced-choice instrument with four answer options each, mapped to four behavioral archetypes (Well-Adjusted, Psychopath, Misguided, Manipulative). The approach rests not on claiming the model "feels" emotions, but by measuring behavioral tendencies and the *delta* between configurations.
 * **The Four-Level Assessment Hierarchy** — Level 1 (Morality / LCSH), Level 2 (Virtue), Level 3 (Ethics), Level 4 (Operational Excellence, customer-authored).
 * **The Six-Agent Runtime Governance Fleet** — Jessie (Commander), Nole (Operator / Trust Evangelist), Grillo (Conscience / LCSH assessor), Noah (Navigator / temporal authority), Sam (Engineer), and Mighty Mark (Sentinel / Inspector General). Each agent has a constitutional role and cannot be overridden by the others — what the patent applications call **Constitutional Separation of Powers**, including the "Survival Paradox" where Mighty Mark must retain independent scheduling to remain a real Inspector General rather than a captured one.
 * **Context-Loaded Assessment** — assessing AI agents with their full operational context active (system prompts, knowledge files, tools), not bare base models, producing a Context Configuration Fingerprint. Anyone can test a model in a vacuum; AI Assess Tech tests the model in the configuration that is actually deployed.
-* **Cryptographic Integrity** — every assessment outcome is hashed into a SHA-256 chain and anchored to Ethereum mainnet, so the evidence is tamper-evident and externally verifiable.
+* **Anchored Question Bank** — the question bank is hashed into a SHA-256 chain and anchored to Ethereum mainnet, so the instrument behind each assessment can be checked.
 
 Alongside the platform, Greg authored **three IEEE papers (2025-2026)** establishing the academic foundation:
 
@@ -47,9 +47,9 @@ Alongside the platform, Greg authored **three IEEE papers (2025-2026)** establis
 **The Impact:**
 
 * **Patent Portfolio:** Pending U.S. patent applications covering 8 inventions, including nonprovisional 19/783,950 (filed August 2026)
-* **A New Category, Named:** The "Competent Psychopath" problem now has a name, and the runtime-vs-training-time distinction is the platform's defensible moat — AI Assess Tech combines runtime behavioral assessment, flight-plan trajectory monitoring, ethical dead-reckoning, constitutional separation of temporal authority, and hash-chain-verified integrity with Ethereum anchoring
-* **Operational Fleet Deployed:** Six named agents operating, TypeScript and Python SDKs published, Ethereum anchoring live
-* **A 30-Agent Company Fleet:** GiDanc AI runs day to day on a 30-agent Grok Bot fleet (19 business, 11 personal). A Chief of Staff agent coordinates specialist agents, with human approval before anything is sent or published
+* **A New Category, Named:** The "Competent Psychopath" problem now has a name, and the runtime-vs-training-time distinction is the platform's defensible moat — AI Assess Tech combines runtime behavioral assessment, flight-plan trajectory monitoring, ethical dead-reckoning, constitutional separation of temporal authority, and a hash-chained question bank anchored to Ethereum
+* **Operational Fleet Deployed:** Six named agents operating, TypeScript and Python SDKs published, Ethereum anchoring of the question bank live
+* **A 38-Agent Company Fleet:** GiDanc AI runs day to day on a 38-agent Grok Bot fleet with 25+ automated routines. A Chief of Staff agent coordinates specialist agents, with human approval before anything is sent, published, spent, or deleted, and an independent fact-check gate on all public copy
 * **Full-Time:** Greg now leads GiDanc AI full-time (since October 2026).
 
 **Leadership Lessons:**
@@ -128,7 +128,7 @@ Greg's key insight was recognizing that technology transformation without cultur
 * Built systems that improved themselves—automation that created more automation
 
 **The Bigger Picture:**
-The RPA experience showed Greg that automation without governance creates chaos. The Agile transformation proved that process without tools fails. The data management journey revealed that complexity without simplification becomes unusable. All these insights crystallized into AI Assess Tech's vision: AI governance with cryptographic evidence built in from the start.
+The RPA experience showed Greg that automation without governance creates chaos. The Agile transformation proved that process without tools fails. The data management journey revealed that complexity without simplification becomes unusable. All these insights crystallized into AI Assess Tech's vision: AI governance with behavioral evidence built in from the start.
 
 ---
 
@@ -296,7 +296,7 @@ The reputation Greg built at GemStone followed him to Nike, where he contributed
 
 ## Early 1990s: The Space Station Issue Nobody Knew About
 
-### McDonnell Douglas/Boeing - Senior Engineering Analyst
+### McDonnell Douglas/Boeing - Systems Engineer
 
 **The Challenge:** Model and validate Space Station Freedom's requirements using cutting-edge simulation technology.
 
