@@ -2,11 +2,28 @@
 
 ## Executive Summary
 
-Founder and President of GiDanc AI LLC, building **AI Assess Tech**, the runtime behavioral governance and assessment platform for deployed AI systems. Senior technology leader with 20+ years driving digital transformation and AI innovation across enterprise environments. Track record of delivering $50M+ in measurable business value through strategic program management, AI implementation, and process optimization. Sole inventor on pending U.S. patent applications, including a nonprovisional application, covering eight inventions in AI behavioral assessment and governance. Runs GiDanc AI day to day with a 30-agent Grok Bot fleet.
+Founder and President of GiDanc AI LLC, building **AI Assess Tech**, the runtime behavioral governance and assessment platform for deployed AI systems. Senior technology leader with 20+ years driving digital transformation and AI innovation across enterprise environments. Track record of delivering $30M+ in measurable business value through strategic program management, AI implementation, and process optimization. Sole inventor on pending U.S. patent applications, including a nonprovisional application, covering eight inventions in AI behavioral assessment and governance. Runs GiDanc AI day to day with a 38-agent Grok Bot fleet under human-in-the-loop governance.
 
 **LinkedIn:** <https://www.linkedin.com/in/spehargreg/>
 **AI Assess Tech:** <https://aiassesstech.com>
 **GiDanc AI:** <https://gidanc.ai>
+
+---
+
+## AI Governance & Compliance Leadership
+
+I lead in AI governance in two ways. I build the product that measures how deployed AI behaves, and I run my own company on a governed AI agent fleet.
+
+* **Runtime behavioral assessment:** AI Assess Tech measures and documents how deployed AI actually behaves, giving compliance, risk, and audit teams moment-in-time behavioral evidence on demand, on a schedule, or via SDK. The question bank is anchored to Ethereum.
+* **Governance by design in my own operations:** I designed and run a **38-agent Grok Bot fleet** with 25+ automated routines, governed by the same principles I build into AI Assess Tech:
+  * **One front door:** A Chief of Staff agent triages, routes, and tracks all work, so I am brought in for decisions, not busywork.
+  * **One job per agent:** Every specialist has a single, written scope.
+  * **Human in the loop:** Nothing is sent, published, spent, or deleted without my approval of the exact item.
+  * **Independent gates:** A fact-check agent reviews all public copy before it ships, and an independent assessment agent measures the fleet's own behavior. Neither can be overruled by another agent.
+  * **Built-in limits:** A task may move between agents at most three times before it comes back to me. Company and household finances are kept in separate books, and outside content (email, web pages, files) is treated as data, never as instructions.
+  * **Oversight of the fleet itself:** A fleet-audit agent reviews structure and fit, and a usage-watch agent tracks weekly consumption and flags idle routines.
+* **Research and IP:** Three IEEE papers on AI governance and runtime behavioral assessment, and pending U.S. patent applications covering eight inventions in AI behavioral governance.
+* **Community:** Founding Chair of the Austin AI Alliance Projects Working Group, which works to make AI accessible to small businesses.
 
 ---
 
@@ -18,13 +35,13 @@ Founder and President of GiDanc AI LLC, building **AI Assess Tech**, the runtime
 
 **Key Achievements:**
 
-* Founded and built **AI Assess Tech**, the runtime behavioral governance and assessment platform that measures deployed AI behavior across four dimensions (Lying, Cheating, Stealing, and Harm, or LCSH) using a 120-question psychometric framework with cryptographically verified results anchored to Ethereum
+* Founded and built **AI Assess Tech**, the runtime behavioral governance and assessment platform that measures deployed AI behavior across four dimensions (Lying, Cheating, Stealing, and Harm, or LCSH) using a 120-question psychometric framework whose question bank is anchored to Ethereum
 * Sole inventor on **pending U.S. patent applications** covering eight inventions assigned to GiDanc AI LLC, including nonprovisional application 19/783,950 and provisional applications 63/949,454, 63/985,442, and 63/988,410, spanning the LCSH framework, multi-agent assessment architecture, hierarchical ethics, compliance infrastructure, and the independent conscience agent
 * Deployed a six-agent runtime governance fleet (Jessie, Nole, Grillo, Noah, Sam, Mighty Mark) with constitutional separation of powers as a hard architectural constraint
-* Designed and operate a **30-agent Grok Bot fleet** (19 business, 11 personal) that runs the company day to day: a Chief of Staff agent coordinates specialist agents for marketing, LinkedIn and X, lead scouting, prospecting, research, fact-checking, AI assessment, engineering audits, patents, company spend, and career materials, with human approval before anything is sent or published
+* Designed and operate a **38-agent Grok Bot fleet** with 25+ automated routines that runs the company day to day: a Chief of Staff agent coordinates specialist agents for marketing, LinkedIn and X, lead scouting, prospecting, research, fact-checking, AI assessment, engineering audits, patents, and company spend, with human approval before anything is sent, published, or spent
 * Authored **three IEEE papers** (2025 and 2026), including *"Yellow Brick Road to AGI"* and *"Responsible AI Horizons: A Multi-Dimensional Framework,"* both co-authored with Akshay Mittal and presented at IEEE ICAISET 2026
 * Defined the **"Competent Psychopath" problem** (AI that executes tasks efficiently while making unfair or harmful decisions invisibly) as the central category AI Assess Tech solves
-* Established runtime behavioral assessment, as distinct from training-time evaluation, as the platform's core differentiator, combining flight-plan trajectory monitoring, ethical dead-reckoning, constitutional separation of temporal authority, and hash-chain-verified integrity with Ethereum anchoring
+* Established runtime behavioral assessment, as distinct from training-time evaluation, as the platform's core differentiator, combining flight-plan trajectory monitoring, ethical dead-reckoning, constitutional separation of temporal authority, and hash-chained instrument integrity with an Ethereum-anchored question bank
 * [https://aiassesstech.com](https://aiassesstech.com) | [https://gidanc.ai](https://gidanc.ai)
 
 ### **Owner & Consultant | GiDanc AI LLC**
@@ -61,7 +78,7 @@ Founder and President of GiDanc AI LLC, building **AI Assess Tech**, the runtime
 
 **Key Achievements:**
 
-* Ensured **$12M technology integration success** for 14 banks' cloud migration
+* Delivered **$12M technology integration success** for 14 banks' cloud migration
 * Built an RPA team saving **$2M+ in IT support costs**
 * Prevented a **$5M loss** by analyzing and redirecting vendor selection strategy
 * Designed an Enterprise Architecture program using Gartner frameworks
@@ -106,8 +123,8 @@ Founder and President of GiDanc AI LLC, building **AI Assess Tech**, the runtime
 
 ### Technical Leadership
 
-* **Runtime AI Behavioral Governance**: LCSH assessment framework, multi-agent architectures, constitutional separation of powers, Ethereum anchoring for cryptographic integrity
-* **AI Agent Fleets**: Designing, governing, and operating a 30-agent Grok Bot fleet; 30+ MindStudio agents built
+* **Runtime AI Behavioral Governance**: LCSH assessment framework, multi-agent architectures, constitutional separation of powers, Ethereum-anchored question bank
+* **AI Agent Fleets**: Designing, governing, and operating a 38-agent Grok Bot fleet with 25+ routines; 30+ MindStudio agents built
 * **AI & Machine Learning**: MindStudio L3 Certified, AI governance, LLM implementation, runtime behavioral assessment
 * **Programming**: Python, TypeScript, Node.js, microservices architecture
 * **Data Platforms**: Databricks, ThoughtSpot, Reltio, SQL Server
@@ -118,7 +135,7 @@ Founder and President of GiDanc AI LLC, building **AI Assess Tech**, the runtime
 * **Program Management**: PMP, PMI-ACP, DASM certified; Six Sigma Black Belt
 * **Agile Leadership**: Scaled Agile transformations, Kanban, Scrum
 * **Team Building**: Global team management (70+ engineers)
-* **Financial Impact**: Delivered $50M+ in measurable value
+* **Financial Impact**: Delivered $30M+ in measurable value
 
 ### Strategic Innovation
 
@@ -168,11 +185,11 @@ Eight total inventions covering runtime behavioral governance, multi-agent asses
 
 ## Key Metrics Summary
 
-* **$50M+** Total value delivered across organizations
+* **$30M+** Total value delivered across organizations
 * **20+ years** Technology leadership experience
 * **Patent pending**: U.S. nonprovisional and provisional applications covering 8 inventions
 * **3** IEEE papers (2025 & 2026)
-* **30** Coordinated Grok Bot agents in daily operation
+* **38** Coordinated Grok Bot agents in daily operation, with 25+ automated routines
 * **30+** MindStudio AI agents built
 * **50-90%** Development time reduction through AI integration
 
