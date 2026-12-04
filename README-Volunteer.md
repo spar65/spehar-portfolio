@@ -2,7 +2,16 @@
 
 ## Volunteer Leadership & Community Impact - Executive Summary
 
-Since 1985, Greg Spehar has shown a sustained commitment to volunteer leadership spanning professional development, nonprofit governance, youth mentorship, and community service. His volunteer portfolio combines technical expertise and servant leadership across diverse contexts, from serving as Finance VP for FACES Foundation and two-term PMI Portland Board Member (Outreach), to founding Chair of the Austin AI Alliance Projects Working Group, which works to make AI accessible to small businesses. His service extends from local impact through youth soccer coaching and Toastmasters leadership to global outreach, including family participation in a medical mission to Acuña, Mexico. This consistent pattern of community engagement reflects core values of empowering underserved populations, building professional communities of practice, and modeling servant leadership across every career stage, from undergraduate engineering fraternity member to technology executive.
+Since 1985, Greg Spehar has shown a sustained commitment to volunteer leadership spanning professional development, nonprofit governance, youth mentorship, and community service. His volunteer portfolio combines technical expertise and servant leadership across diverse contexts, from serving as Finance VP for FACES Foundation and two-term PMI Portland Board Member (Outreach), to founding Chair of the Austin AI Alliance Projects Working Group, which works to make AI accessible to small businesses, and Director of Partnerships for the Texas AI Alliance. His service extends from local impact through youth soccer coaching and Toastmasters leadership to global outreach, including family participation in a medical mission to Acuña, Mexico. This consistent pattern of community engagement reflects core values of empowering underserved populations, building professional communities of practice, and modeling servant leadership across every career stage, from undergraduate engineering fraternity member to technology executive.
+
+## **Texas AI Alliance - Director of Partnerships**
+**Texas | 2026 - Present**
+
+Serve as Director of Partnerships for the Texas AI Alliance, helping take the Alliance's community model beyond Austin to Dallas, Houston, and San Antonio. Build relationships with sponsors, partner organizations, and local AI leaders in each city, and help plan the outreach and events that bring new members into the Alliance.
+
+**Key Contribution:** Extending the Alliance's mission of practical, responsible AI adoption from one city to a statewide network, connecting Texas businesses and AI practitioners with the people and resources to put AI to work.
+
+---
 
 ## **Humbly We Serve 513 - Acuña Medical Mission Trip Volunteer**
 **Acuña, Mexico | November 14-16, 2025**
