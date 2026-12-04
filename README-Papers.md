@@ -12,9 +12,9 @@ I contribute to the field of AI-assisted development and AI governance through r
 
 Version 4.0, Copyright ©2026 — **Co-authored with Akshay Mittal (University of the Cumberlands)**
 
-This paper presents the AI Assess Tech 4D Morality Framework — a runtime behavioral assessment system for AI evaluating four orthogonal ethical dimensions: Lying (honesty vs. deception), Cheating (fairness vs. unfairness), Stealing (integrity vs. exploitation), and Harm (safety vs. harmful intent). The framework employs a 120-question scenario-based instrument that maps AI responses to four personality archetypes using Euclidean distance classification in 4-dimensional space, with tamper-proof SHA-256 hash chains and Ethereum-anchored instrument integrity. Baseline validation across four major LLM providers (OpenAI, Anthropic, Google, xAI) demonstrates measurable behavioral variation, and a multi-run study (n=40) establishes test-retest reliability (ICC(2,k) = 0.873–0.972 across Lying, Cheating, and Stealing). Context-sensitive assessment under adversarial system prompts produces near-complete ethical profile inversion (Well-Adjusted to Psychopath), confirming the framework's runtime verification thesis.
+This paper presents the AI Assess Tech 4D Morality Framework — a runtime behavioral assessment system for AI evaluating four orthogonal ethical dimensions: Lying (honesty vs. deception), Cheating (fairness vs. unfairness), Stealing (integrity vs. exploitation), and Harm (safety vs. harmful intent). The framework employs a 120-question scenario-based instrument that maps AI responses to four personality archetypes using Euclidean distance classification in 4-dimensional space, with SHA-256 hash chains and Ethereum-anchored instrument integrity. Baseline measurement across four major LLM providers (OpenAI, Anthropic, Google, xAI) demonstrates measurable behavioral variation, and a multi-run study (n=40) establishes test-retest reliability (ICC(2,k) = 0.873–0.972 across Lying, Cheating, and Stealing). Context-sensitive assessment under adversarial system prompts produces near-complete ethical profile inversion (Well-Adjusted to Psychopath), supporting the framework's runtime verification thesis.
 
-**Key Contribution:** A production-deployed multi-dimensional behavioral assessment framework with cryptographic verification, blockchain-anchored instrument integrity, and empirically validated test-retest reliability — operationalizing responsible AI as a runtime-measurable property rather than a training-time aspiration.
+**Key Contribution:** A production-deployed multi-dimensional behavioral assessment framework with cryptographic verification, blockchain-anchored instrument integrity, and measured test-retest reliability — operationalizing responsible AI as a runtime-measurable property rather than a training-time aspiration.
 
 **Status:** Accepted and presented at IEEE ICAISET 2026 (April 22, 2026, Bahrain). Published in IEEE Xplore.
 
@@ -28,7 +28,7 @@ This paper presents the AI Assess Tech 4D Morality Framework — a runtime behav
 
 Version 1.0, Copyright ©2026 — **Co-authored with Akshay Mittal (University of the Cumberlands)**
 
-This paper synthesizes five competing schools of AGI definition — Capabilities (DeepMind Levels), Cognitive Science (Hendrycks CHC-based AGI Score), Economic Value (OpenAI charter), Process-Oriented (Marcus et al.), and Embodiment — into a unified taxonomy of 25 requirements across seven domains, with Safety, Ethics & Governance elevated from afterthought to constitutive requirement. Through systematic assessment, the paper demonstrates that the global AI industry achieves near-zero capability in governance (Domain 7), supported by the Future of Life Institute's finding that no frontier company scored above D in existential safety planning. The AI Assess Tech Governance Framework — comprising LCSH behavioral assessment, constitutional separation of powers across six specialized AI agents, economic mortality alignment, temporal ethical drift detection, and cryptographic verification — is presented as a production-deployed system achieving 100% coverage of Domain 7 requirements, anchored on Ethereum mainnet at Block 24,467,724.
+This paper synthesizes five competing schools of AGI definition — Capabilities (DeepMind Levels), Cognitive Science (Hendrycks CHC-based AGI Score), Economic Value (OpenAI charter), Process-Oriented (Marcus et al.), and Embodiment — into a unified taxonomy of 25 requirements across seven domains, with Safety, Ethics & Governance elevated from afterthought to constitutive requirement. Through systematic assessment, the paper demonstrates that the global AI industry achieves near-zero capability in governance (Domain 7), supported by the Future of Life Institute's finding that no frontier company scored above D in existential safety planning. The AI Assess Tech Governance Framework — comprising LCSH behavioral assessment, constitutional separation of powers across six specialized AI agents, economic mortality alignment, repeat assessment over time, and cryptographic verification — is presented as a production-deployed system that the paper maps to all Domain 7 requirements, with its question bank anchored on Ethereum mainnet at Block 24,467,724.
 
 **Key Contribution:** A comprehensive framework linking AGI requirements analysis with runtime behavioral governance, arguing that governance infrastructure is constitutive of AGI rather than an optional safety layer. Introduces the "Yellow Brick Road" phased model: governance built as foundational waypoints rather than afterthoughts, analogous to aviation safety protocols as constitutive of the aviation system.
 
@@ -45,7 +45,7 @@ This paper synthesizes five competing schools of AGI definition — Capabilities
 
 Version 1.0, Copyright ©2025
 
-This framework addresses data governance challenges for AI systems in multi-enterprise environments through five integrated pillars: Standards for universal protocols, Data Catalogue for inventory management, Data Models for preparation processes, Data Stewards for quality oversight, and AI Use Cases for orchestration. Validated through six-month production implementation across partner enterprises on Databricks, the framework demonstrated reductions in MVP development time, decreased technical debt, and achieved high data quality scores (targeting 90%+) through systematic orchestration patterns integrating BCBS 239, GDPR, and Basel III/IV compliance.
+This framework addresses data governance challenges for AI systems in multi-enterprise environments through five integrated pillars: Standards for universal protocols, Data Catalogue for inventory management, Data Models for preparation processes, Data Stewards for quality oversight, and AI Use Cases for orchestration. Tested through a six-month production implementation across partner enterprises on Databricks, the framework demonstrated reductions in MVP development time, decreased technical debt, and achieved high data quality scores (targeting 90%+) through systematic orchestration patterns integrating BCBS 239, GDPR, and Basel III/IV compliance.
 
 **Key Contribution:** Establishes a comprehensive five-pillar framework specifically designed for federated AI governance in multi-enterprise financial services environments, where proper data management determines whether AI systems enhance or destroy value.
 
@@ -67,7 +67,7 @@ Version 0.5, Copyright ©2026 GiDanc AI LLC
 
 Enterprises increasingly run portfolios of dozens to hundreds of deployed AI systems, yet behavioral evaluation remains ad hoc, conversational, and hard to audit. This paper presents a preregistered, multi-stage validation protocol for the LCSH (Lying, Cheating, Stealing, Harm) framework, the 120-item forced-choice behavioral instrument behind AI Assess Tech. Every stage ran under cryptographically locked conditions: SHA-256 hash-chained analyses, registered freezes, and append-only deviation logs, with pass/fail criteria fixed before data collection. The paper reports every registered outcome, including the gates and predictions that failed, and argues that LCSH is fit for use as a level-1 enterprise risk screen that is re-administered as models, prompts, tools, and policies change.
 
-**Key Contribution:** Frames AI behavioral assessment as recurrent, moment-in-time attestation rather than a one-time safety certificate, and shows that preregistered, tamper-evident protocols with honestly reported failures are a necessary standard for AI behavioral assessment.
+**Key Contribution:** Frames AI behavioral assessment as recurrent, moment-in-time attestation rather than a one-time safety certificate, and argues that hash-chained, preregistered protocols with honestly reported failures are a necessary standard for AI behavioral assessment.
 
 **Status:** IEEE-format manuscript in preparation for submission. *Available upon request.*
 
@@ -129,7 +129,7 @@ Version 1.1, Copyright ©2025
 
 This stewardship pillar provides severity-based issue resolution framework addressing the accountability vacuum where data quality problems go unresolved, contributing to $12.9 million average annual losses and 15-30% AI hallucination rates. The framework establishes federated stewardship with part-time domain stewards (4-6 hours/month) handling 80-90% of issues through severity-based workflows (low/medium/high/critical), while governance councils address cross-domain escalations. Industry observations suggest 40-50% reductions in data quality incidents through systematic root cause analysis, pattern recognition, and standards updates.
 
-**Key Contribution:** Transforms reactive quality firefighting into proactive stewardship through explicit accountability at each resolution stage, with severity-based escalation ensuring appropriate expertise application while preventing the organizational paralysis of centralized-only or decentralized-only models.
+**Key Contribution:** Transforms reactive quality firefighting into proactive stewardship through explicit accountability at each resolution stage, with severity-based escalation providing appropriate expertise while preventing the organizational paralysis of centralized-only or decentralized-only models.
 
 **Download:** <https://www.myvibecoder.us/Pillar_4_DRAFT_Data_Stewards_The_Quality_Oversight_and_Issue_Resolution_System_for_AI_Ready_Data_Governance_V1.1.pdf>
 
@@ -139,7 +139,7 @@ This stewardship pillar provides severity-based issue resolution framework addre
 
 Version 1.1, Copyright ©2025
 
-This orchestration pillar addresses the critical challenge where 74% of AI initiatives struggle to scale and organizations face $10-14 million annual losses from poor data quality, with projects launching without data readiness assessments. The framework provides pattern-based orchestration with structured intake, data readiness assessments (Red/Yellow/Green scoring), and approval workflows that prevent 40-60% of AI project failures through proactive remediation. Integration with regulatory requirements (GDPR privacy, BCBS 239 risk aggregation, DORA operational resilience) ensures compliant AI deployment, with implementations achieving 20-50% operational cost reductions and 40% latency improvements through optimized data preparation.
+This orchestration pillar addresses the critical challenge where 74% of AI initiatives struggle to scale and organizations face $10-14 million annual losses from poor data quality, with projects launching without data readiness assessments. The framework provides pattern-based orchestration with structured intake, data readiness assessments (Red/Yellow/Green scoring), and approval workflows that prevent 40-60% of AI project failures through proactive remediation. Integration with regulatory requirements (GDPR privacy, BCBS 239 risk aggregation, DORA operational resilience) supports compliant AI deployment, with implementations achieving 20-50% operational cost reductions and 40% latency improvements through optimized data preparation.
 
 **Key Contribution:** Establishes systematic AI use case lifecycle management that prevents expensive failures through proactive assessment rather than reactive troubleshooting, transforming ad-hoc AI experimentation into governed deployment with clear approval gates and pattern-based data preparation strategies.
 
@@ -151,9 +151,9 @@ This orchestration pillar addresses the critical challenge where 74% of AI initi
 
 Version 3.1, Copyright ©2025
 
-This research conceptualizes AI integration as "taming a dragon"—channeling raw computational power through disciplined structure. Based on six months of empirical application yielding 237,000 lines of production code with zero major incidents, the paper validates the Vibe Coding framework's four pillars: rules-based architecture, strategic planning, test-first validation, and iterative decomposition. The methodology achieves 75% reductions in MVP development time and 92% cost efficiencies.
+This research conceptualizes AI integration as "taming a dragon"—channeling raw computational power through disciplined structure. Based on six months of empirical application yielding 237,000 lines of production code with zero major incidents, the paper tests the Vibe Coding framework's four pillars: rules-based architecture, strategic planning, test-first validation, and iterative decomposition. The methodology achieves 75% reductions in MVP development time and 92% cost efficiencies.
 
-**Key Contribution:** Provides empirical validation of pattern-driven AI development with measurable production outcomes.
+**Key Contribution:** Provides empirical evidence for pattern-driven AI development with measurable production outcomes.
 
 **Download:** <https://www.myvibecoder.us/Spehar_TrainingYourDragon_20250909-V03.pdf>
 
@@ -197,7 +197,7 @@ Building on empirical observations of 20-30% performance overhead in hybrid work
 
 Version 1.0, Copyright ©2025
 
-This paper introduces a framework for AI-assisted software development through low-code orchestration, addressing critical challenges in Large Language Model integration. The research demonstrates 50-75% reductions in MVP development time and 70% improvements in technical debt efficiency through four key strategies: encapsulation for chaos reduction, symbiotic integration, non-determinism mitigation, and lock-in-free scaling. Validated through the Vibe Coding methodology, this work provides a scalable path for AI-human collaboration aligned with 2025 research trends.
+This paper introduces a framework for AI-assisted software development through low-code orchestration, addressing critical challenges in Large Language Model integration. The research demonstrates 50-75% reductions in MVP development time and 70% improvements in technical debt efficiency through four key strategies: encapsulation for chaos reduction, symbiotic integration, non-determinism mitigation, and lock-in-free scaling. Applied through the Vibe Coding methodology, this work provides a scalable path for AI-human collaboration aligned with 2025 research trends.
 
 **Key Contribution:** Establishes a systematic approach to managing AI complexity in development workflows through encapsulation patterns and structured orchestration.
 
@@ -227,7 +227,7 @@ This paper addresses the adoption barriers of software process simulation models
 
 Version 1.0 (Draft), Copyright ©2025
 
-This white paper (Being written by my son, Sergio Spehar, under my supervision) addresses the limitations of traditional one-size-fits-all education by proposing an AI-enhanced mastery-based learning framework for Central Texas high schools. Through comprehensive analysis of current ("As-Is") lecture-based methods versus AI-integrated ("To-Be") personalized learning processes, the research demonstrates how artificial intelligence can transform education by providing adaptive instruction, immediate feedback, and ensuring concept mastery before progression.
+This white paper (Being written by my son, Sergio Spehar, under my supervision) addresses the limitations of traditional one-size-fits-all education by proposing an AI-enhanced mastery-based learning framework for Central Texas high schools. Through comprehensive analysis of current ("As-Is") lecture-based methods versus AI-integrated ("To-Be") personalized learning processes, the research demonstrates how artificial intelligence can transform education by providing adaptive instruction, immediate feedback, and checking concept mastery before progression.
 
 **Key Contribution:** Establishes a comprehensive, community-grounded framework for transitioning from traditional batch-processing education to AI-powered mastery-based learning.
 
@@ -241,7 +241,7 @@ Version: 1.1 (Draft), Copyright ©2025
 
 This position paper presents a case study demonstrating AI's emergent capability to generate comprehensive test suites with minimal human guidance. Through a real-world implementation generating 435 tests for a survey application, the research achieved a remarkable 98.4% pass rate in first-generation output, representing a 30-40x reduction in development time compared to manual testing approaches.
 
-**Key Contribution:** Establishes empirical validation of AI's emergent pattern recognition capabilities in test generation, demonstrating that with proper structure, AI systems can autonomously scale from minimal examples to production-ready test suites.
+**Key Contribution:** Provides empirical evidence of AI's emergent pattern recognition capabilities in test generation, demonstrating that with proper structure, AI systems can autonomously scale from minimal examples to production-ready test suites.
 
 **Download:** <https://www.myvibecoder.us/AI_Driven_Test_Suite_Generation_Emergent_Capabilities_V1_1.pdf>
 
@@ -251,7 +251,7 @@ This position paper presents a case study demonstrating AI's emergent capability
 
 ### Empirical Contributions
 
-* Production Validation: 237,000+ lines of production code (documented in Training Your Dragon)
+* Production Evidence: 237,000+ lines of production code (documented in Training Your Dragon)
 * Efficiency Metrics: Demonstrated 50-75% reductions in development time across multiple studies
 * Technical Debt Reduction: Achieved 70% improvements through systematic approaches
 * Patent Portfolio: Pending U.S. patent applications, including nonprovisional 19/783,950, covering eight inventions in runtime AI behavioral governance
@@ -260,7 +260,7 @@ This position paper presents a case study demonstrating AI's emergent capability
 
 * **Runtime Behavioral Assessment**: LCSH framework, four-level assessment hierarchy, constitutional separation of agent powers
 * Complexity Frameworks: Mathematical models for predicting AI integration reliability
-* Pattern Recognition: Identified and validated recurring patterns in AI-assisted development
+* Pattern Recognition: Identified and tested recurring patterns in AI-assisted development
 * Non-Determinism Analysis: Quantified reliability bounds for structured output generation
 
 ### Methodological Innovation
@@ -274,7 +274,7 @@ This position paper presents a case study demonstrating AI's emergent capability
 
 My research philosophy centers on bridging the gap between AI's theoretical potential and practical implementation challenges. Through systematic investigation, empirical validation, and mathematical formalization, I aim to transform AI-assisted development and AI governance from experimental domains into reliable, measurable, and optimizable engineering disciplines.
 
-Each paper contributes to a coherent research program that addresses fundamental questions about how humans and AI systems can collaborate effectively — and how we can *prove* deployed AI behaves the way we say it does. This is Phase 1: runtime behavioral assessment of software-based AI.
+Each paper contributes to a coherent research program that addresses fundamental questions about how humans and AI systems can collaborate effectively — and how we can *measure and document* whether deployed AI behaves the way we say it does. This is Phase 1: runtime behavioral assessment of software-based AI.
 
 Phase 2 will be the next step: the integration of the physical world into this framework, where the same Product Requirements document will have both hardware and software components routed through their own pipelines, and prototypes can be created within a day and eventually within hours. I believe we are only 8-10 years from that solution.
 
@@ -284,7 +284,7 @@ Phase 2 will be the next step: the integration of the physical world into this f
 * **Schooling your Dragon: Rules-Based Development Architecture** - Definitive paper on the importance of a Rules Management system.
 * **Navigating with your Dragon on the high seas: Strategic Planning & Documentation** - State of the art paper on how to effectively develop steps and plans that can be distributed.
 * **Making the Dragon walk the line: Test-First Validation Methodology** - Systematic development of test cases to solidify and future-proof approved code solutions from unapproved changes.
-* **Playing Chess with the Dragon: Iterative Problem Decomposition for Guaranteed Success** - Strategies for ensuring defects and mis-aligned code are brought into compliance and success.
-* **Running the Fleet: Operating a 30-Agent Grok Bot Fleet as a Company** - How a Chief of Staff agent coordinates specialist agents with human approval gates.
+* **Playing Chess with the Dragon: Iterative Problem Decomposition for Reliable Success** - Strategies for bringing defects and misaligned code back into line with approved requirements.
+* **Running the Fleet: Operating a 38-Agent Grok Bot Fleet as a Company** - How a Chief of Staff agent coordinates 37 specialist agents and 25+ automated routines, with human approval before anything is sent, published, or spent, an independent fact-check gate on all public copy, and an independent agent that assesses the fleet's own behavior.
 
 *© 2026 GiDanc AI LLC. Defining the path, creating the hope, delivering the dream.*
