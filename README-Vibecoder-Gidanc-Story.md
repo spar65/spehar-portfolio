@@ -55,7 +55,8 @@ The 2024 proposal's design:
 
 This wasn't about constraining AI—it was about giving it wings to fly safely.
 
-The proposal, submitted to OpenAI's Superalignment grant program in 2024, available upon request.
+The proposal was submitted to OpenAI's Superalignment grant program in 2024 and is available upon request.
+
 ### **2024: A Step Along the Way - Enter VIBEcoder**
 
 The framework showed promise in testing, but developers faced a practical problem: AI could generate code at superhuman speed, but it created technical debt at the same pace. Security vulnerabilities multiplied. Code bloat exploded. Projects became unmaintainable.
@@ -82,13 +83,13 @@ The goal: MVPs in weeks, not months. Security built-in, not bolted-on. Code that
 
 VIBEcoder pointed the way to the bigger question: once AI is deployed, how do you know it still behaves the way you say it does?
 
-[AI Assess Tech](https://aiassesstech.com) is Greg's answer: a runtime behavioral governance and assessment platform that measures deployed AI across **Lying, Cheating, Stealing, and Harm (LCSH)** using a 120-question framework. Results are anchored to Ethereum via SHA-256 hash chains, producing tamper-evident evidence of how deployed AI behaves.
+[AI Assess Tech](https://aiassesstech.com) is Greg's answer: a runtime behavioral governance and assessment platform that measures deployed AI across **Lying, Cheating, Stealing, and Harm (LCSH)** using a 120-question framework. Its question bank is anchored to Ethereum via SHA-256 hash chains, and each assessment produces moment-in-time evidence of how deployed AI behaves.
 
 Its four-level hierarchy—**Morality, Virtue, Ethics, and Operational Excellence**—grew directly out of the 2008 four-dimensional framework. A six-agent governance fleet carries out the assessment work.
 
 Greg is sole inventor on pending U.S. patent applications (including nonprovisional 19/783,950) covering eight inventions, and author of three IEEE papers (2025-2026).
 
-Greg now runs GiDanc AI full-time with a 30-agent Grok Bot fleet, where a Chief of Staff agent coordinates specialists and human approval is required before anything goes out. These are the same governance ideas, applied to his own company. He also built [CashCanvas](https://www.cashcanvas.us/), a household finance app with AI at its core, which one of his fleet agents runs on.
+Greg now runs GiDanc AI full-time with a 38-agent Grok Bot fleet and 25+ automated routines, where a Chief of Staff agent coordinates specialists and human approval is required before anything is sent, published, spent, or deleted. These are the same governance ideas, applied to his own company. He also built [CashCanvas](https://www.cashcanvas.us/), a household finance app with AI at its core, which one of his fleet agents runs on.
 
 ### **The Dance Continues: GiDanc + VIBEcoder + AI Assess Tech**
 
@@ -97,7 +98,7 @@ Today, GiDanc AI LLC represents the full journey:
 - **VIBEcoder**: The practical application—giving developers wings while keeping them grounded
 - **AI Assess Tech**: The evidence—measuring how deployed AI actually behaves
 
-The same framework that helped humans make better decisions now measures whether AI makes ethical choices, millions of times per second.
+The same framework that helped humans make better decisions now measures whether AI makes ethical choices.
 
 ---
 
@@ -111,8 +112,8 @@ The same framework that helped humans make better decisions now measures whether
 
 ### **For AI (2023-Present):**
 - Measures AI decision patterns at runtime
-- Detects ethical drift
-- Produces tamper-evident evidence of how deployed AI behaves
+- Repeats assessments to compare behavior over time
+- Produces moment-in-time evidence of how deployed AI behaves, against an Ethereum-anchored question bank
 - Scales across large volumes of AI interactions
 
 ### **The Unified Vision:**
