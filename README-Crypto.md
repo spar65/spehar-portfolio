@@ -12,7 +12,7 @@ The **Agricultural Token Trading Platform** is a full-stack application for trad
 
 ### 🌾 Key Skill or Success
 
-**Proof of concept.** I designed and built this blockchain prototype on my own to show how agricultural lending and trading could move faster, cost less, carry less risk, and still meet compliance requirements. The same thinking later shaped the Ethereum-anchored evidence in [AI Assess Tech](https://aiassesstech.com).
+**Proof of concept.** I designed and built this blockchain prototype on my own to show how agricultural lending and trading could move faster, cost less, carry less risk, and still support compliance reporting. The same thinking later shaped the Ethereum-anchored question bank in [AI Assess Tech](https://aiassesstech.com).
 
 ---
 
@@ -207,6 +207,6 @@ The **Agricultural Token Trading Platform** is a full-stack application for trad
 - **Full-Stack Integration**: Frontend, backend, and blockchain working together end to end
 - **Real-Time Trading**: Live order book, matching, and market data over WebSockets
 - **On-Chain Settlement**: ERC-20 token trades executed and tracked on the Ethereum Sepolia testnet
-- **Foundation for AI Assess Tech**: Ethereum anchoring experience that carried into AI Assess Tech's cryptographically verified evidence
+- **Foundation for AI Assess Tech**: Ethereum anchoring experience that carried into AI Assess Tech's Ethereum-anchored question bank
 
 *© 2026 GiDanc AI LLC. Defining the path, creating the hope, delivering the dream.*
