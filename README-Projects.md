@@ -2,7 +2,7 @@
 
 **Founder of AI Assess Tech | Certified MindStudio AI Agent Creator | Chair of Projects, Austin AI Alliance**
 
-I specialize in building enterprise-grade AI solutions that deliver measurable business impact. My current flagship work is **AI Assess Tech** — the runtime behavioral governance and assessment platform for deployed AI systems. Alongside that, I bring 30+ production MindStudio AI agents deployed, a 30-agent Grok Bot fleet that runs GiDanc AI day to day, and expertise spanning financial services, software development, and enterprise operations, transforming complex business challenges into intelligent, automated, and *governable* solutions.
+I specialize in building enterprise-grade AI solutions that deliver measurable business impact. My current flagship work is **AI Assess Tech** — the runtime behavioral governance and assessment platform for deployed AI systems. Alongside that, I bring 30+ production MindStudio AI agents deployed, a 38-agent Grok Bot fleet with 25+ automated routines that runs GiDanc AI day to day, and expertise spanning financial services, software development, and enterprise operations, transforming complex business challenges into intelligent, automated, and *governable* solutions.
 
 ### Greg's Core Expertise:
 
@@ -10,7 +10,7 @@ I specialize in building enterprise-grade AI solutions that deliver measurable b
 
 **Senior Program Management and Offshore Director** - 20+ years
 
-**Grok Bot Agent Fleet** - Designed and operate a 30-agent coordinated AI fleet (19 business, 11 personal) with human approval gates
+**Grok Bot Agent Fleet** - Designed and operate a 38-agent coordinated AI fleet with 25+ automated routines and human approval gates
 
 **MindStudio Certified (2024 & 2025)** - Advanced AI agent development
 
@@ -23,9 +23,9 @@ I specialize in building enterprise-grade AI solutions that deliver measurable b
 ### 🎯 Flagship Enterprise Solutions
 
 **1. AI Assess Tech — Runtime Behavioral Governance for Deployed AI**
-The runtime behavioral governance and assessment platform for deployed AI systems. Measures AI behavior across four dimensions — Lying, Cheating, Stealing, and Harm (LCSH) — using a 120-question psychometric framework with cryptographically verified results anchored to Ethereum. Solves the "Competent Psychopath" problem: AI that executes tasks efficiently while making unfair or harmful decisions invisibly.
+The runtime behavioral governance and assessment platform for deployed AI systems. Measures AI behavior across four dimensions — Lying, Cheating, Stealing, and Harm (LCSH) — using a 120-question psychometric framework whose question bank is anchored to Ethereum. Solves the "Competent Psychopath" problem: AI that executes tasks efficiently while making unfair or harmful decisions invisibly.
 
-Tech: Runtime governance fleet (six named agents), LCSH psychometric framework, Ethereum + SHA-256 hash chains, TypeScript & Python SDKs
+Tech: Runtime governance fleet (six named agents), LCSH psychometric framework, Ethereum-anchored question bank with SHA-256 hash chains, TypeScript & Python SDKs
 Impact: Pending U.S. patent applications (including nonprovisional 19/783,950) covering eight inventions, three IEEE papers (2025-2026), runtime behavioral evidence for regulated industries
 [AI Assess Tech](https://aiassesstech.com)
 
@@ -57,27 +57,27 @@ Tech: Proprietary Guidance AI Framework, MindStudio Integration, Multi-dimension
 Impact: Improved organizational processes and risk mitigation before deployment, regulatory evidence of performance, industry-specific assessment
 
 **6. Mythical Man Year in One Day - AI-Accelerated Development**
-Proving one developer with AI orchestration can deliver what traditionally requires teams and months. Two complete websites (Proyect Paella culinary platform + Investigative Resources professional services) designed, developed, and migrated from Wix to Vercel in under 4 hours total.
+Testing whether one developer with AI orchestration can deliver what traditionally requires teams and months. Two complete websites (Proyect Paella culinary platform + Investigative Resources professional services) designed, developed, and migrated from Wix to Vercel in under 4 hours total.
 
 Tech: Next.js, React, Vercel, Cursor AI, GPT-4
 Impact: ~2 hours per production site, a large jump in development speed, supporting the AI-assisted development thesis
 [Proyect Paella](https://proyectpaella.com) | [IROFWI](https://irofwi.vercel.app)
 
-**7. Grok Bot Agent Fleet: 30 Coordinated AI Agents (2026)**
-A 30-agent fleet (19 business, 11 personal) that runs GiDanc AI day to day. A Chief of Staff agent (Jarvis) coordinates specialists across marketing, social strategy, prospecting, research, fact-checking, AI assessment, engineering, patents, and operations.
+**7. Grok Bot Agent Fleet: 38 Coordinated AI Agents (2026)**
+A 38-agent fleet with 25+ automated routines that runs GiDanc AI day to day. A Chief of Staff agent (Jarvis) coordinates specialists across marketing, social strategy, prospecting, research, fact-checking, AI assessment, engineering, patents, and operations.
 
-Tech: Grok Bot agents, scheduled and event-triggered workflows, shared action tracking, human-approval gates
-Impact: Day-to-day company operations run by coordinated agents, with human approval before anything is sent or published
+Tech: Grok Bot agents, scheduled and event-triggered workflows, shared action tracking, human-approval gates, independent fact-check and assessment gates
+Impact: Day-to-day company operations run by coordinated agents, with human approval before anything is sent, published, spent, or deleted
 
 ---
 
 ## 🚀 #1 - AI Assess Tech: Runtime Behavioral Governance for Deployed AI
 
-**Description**: AI Assess Tech is the runtime behavioral governance and assessment platform for deployed AI systems. Where competitors focus on training-time alignment, AI Assess Tech measures what AI actually *does* once it's running in production — across four behavioral dimensions: Lying, Cheating, Stealing, and Harm (LCSH). Results are cryptographically verified using SHA-256 hash chains and anchored to the Ethereum blockchain, producing evidence that survives audit, regulator scrutiny, and customer due diligence.
+**Description**: AI Assess Tech is the runtime behavioral governance and assessment platform for deployed AI systems. Where competitors focus on training-time alignment, AI Assess Tech measures what AI actually *does* once it's running in production — across four behavioral dimensions: Lying, Cheating, Stealing, and Harm (LCSH). Its question bank is anchored to the Ethereum blockchain with SHA-256 hash chains. Each assessment produces moment-in-time behavioral evidence that teams can share with auditors, regulators, and customers.
 
-**The Problem It Solves — The "Competent Psychopath":** Most AI today is evaluated on whether it produces correct outputs. But an AI can be technically correct and still be quietly harmful — denying loans unfairly, hiding errors, gaming metrics, drifting under load. We named this the "Competent Psychopath" problem: AI that executes tasks efficiently while making unfair or harmful decisions invisibly. Training-time alignment cannot detect it. Only runtime behavioral assessment can.
+**The Problem It Solves — The "Competent Psychopath":** Most AI today is evaluated on whether it produces correct outputs. But an AI can be technically correct and still be quietly harmful — denying loans unfairly, hiding errors, gaming metrics, behaving differently under load. We named this the "Competent Psychopath" problem: AI that executes tasks efficiently while making unfair or harmful decisions invisibly. Training-time alignment alone does not measure it. Runtime behavioral assessment is built to.
 
-**Use Case:** Essential for enterprises deploying AI in regulated and high-stakes industries — insurance, financial services, healthcare, government, and any organization that needs to *prove* their deployed AI behaves the way they say it does. Perfect for compliance officers, risk managers, AI governance leads, and boards facing regulatory scrutiny who can't afford to guess whether their AI systems remain compliant and effective over time.
+**Use Case:** Essential for enterprises deploying AI in regulated and high-stakes industries — insurance, financial services, healthcare, government, and any organization that needs evidence of how its deployed AI actually behaves. Perfect for compliance officers, risk managers, AI governance leads, and boards facing regulatory scrutiny who need evidence of how their AI systems behave, not guesses.
 
 **Key Features:**
 
@@ -85,14 +85,14 @@ Impact: Day-to-day company operations run by coordinated agents, with human appr
 * **Four-Level Assessment Hierarchy** — Level 1 (Morality / LCSH), Level 2 (Virtue), Level 3 (Ethics), Level 4 (Operational Excellence / customer-created)
 * **Context-Loaded Assessment** — Assesses AI agents with their full operational context active (system prompts, knowledge files, tools), not bare base models, producing a Context Configuration Fingerprint
 * **Runtime Behavioral Fleet** — Six named agents operating under constitutional separation of powers: **Jessie** (Commander), **Nole** (Operator/Trust Evangelist), **Grillo** (Conscience/LCSH assessor), **Noah** (Navigator/temporal authority), **Sam** (Engineer), **Mighty Mark** (Sentinel/Inspector General)
-* **Cryptographic Integrity** — SHA-256 hash chains anchored to Ethereum mainnet for tamper-evident assessment evidence
+* **Anchored Question Bank** — The question bank is anchored to Ethereum mainnet, with SHA-256 hash chaining of the instrument
 * **Constitutional Separation of Powers** — Architecture described in the pending patent applications, designed so Grillo assessments are unidirectional and Mighty Mark retains independent scheduling (the "Survival Paradox")
-* **Fleet-Level Bias Drift Detection** — Flagship risk scenario for insurance and regulated industries
+* **Repeat Assessment Over Time** — Run assessments on demand or on a schedule to compare behavior over time, a priority need for insurance and regulated industries
 
 **Technical Foundation:**
 
 * **Patent Portfolio:** Pending U.S. patent applications (including nonprovisional 19/783,950) covering eight inventions — LCSH framework, multi-agent assessment, hierarchical ethics, compliance infrastructure, independent conscience agent
-* **Blockchain:** Ethereum mainnet anchoring + SHA-256 hash chains; Coinbase CDP / Base L2 wallet integration for Nole's economic agency
+* **Blockchain:** Ethereum mainnet anchoring of the question bank + SHA-256 hash chains; Coinbase CDP / Base L2 wallet integration for Nole's economic agency
 * **SDKs:** TypeScript and Python SDKs published
 * **Website:** Next.js / Tailwind / shadcn
 
@@ -103,12 +103,12 @@ Impact: Day-to-day company operations run by coordinated agents, with human appr
 
 **Business Impact:**
 
-* **Runtime vs. Training-Time Moat:** Combines runtime behavioral assessment, flight-plan trajectory monitoring, ethical dead-reckoning, constitutional separation of temporal authority, and hash-chain-verified integrity with Ethereum anchoring
-* **Evidence, Not Promises:** Cryptographically verified behavioral evidence that withstands audit and regulator scrutiny
-* **Insurance & Regulated Industries:** Priority verticals where invisible AI bias drift creates existential risk
+* **Runtime vs. Training-Time Moat:** Combines runtime behavioral assessment, flight-plan trajectory monitoring, ethical dead-reckoning, constitutional separation of temporal authority, and a hash-chained question bank anchored to Ethereum
+* **Evidence, Not Promises:** Moment-in-time behavioral evidence you can hand to an auditor or regulator
+* **Insurance & Regulated Industries:** Priority verticals where invisible AI bias creates serious risk
 
 **Core Value Proposition:**
-*"You can't afford to guess. Prove your AI behaves."* Most companies deploy AI and hope it keeps working. AI Assess Tech provides the runtime behavioral evidence to prove it does — continuously, cryptographically, and at the level of what the AI actually decides, not just what it was trained to say.
+*"You can't afford to guess. Measure how your AI behaves."* Most companies deploy AI and hope it keeps working. AI Assess Tech measures and documents whether it does, at the level of what the AI actually decides, not just what it was trained to say.
 
 [🔗 Visit AI Assess Tech](https://aiassesstech.com) | [📚 Documentation](https://aiassesstech.com/docs) | [🔬 Research Prompts](https://aiassesstech.com/research/prompts)
 
@@ -249,23 +249,25 @@ Transforms traditional development workflows by enabling teams to leverage AI or
 * **Data Processing**: Real-time streaming and batch processing
 * **ML Operations**: Model versioning and deployment pipeline
 
+---
+
 ## 🚀 #5 - GiDanc AI LLC: AI Automation & Behavioral Assessment Systems
 
 **Description**: GiDanc AI LLC is the parent company building AI Assess Tech (see #1). It is an enterprise-grade AI automation, assessment, and compliance-support platform that helps organizations measure whether AI systems behave ethically and in line with their requirements across industries. The platform provides a framework for automating and assessing AI systems against AI Assess Tech's four-level hierarchy — Morality (LCSH), Virtue, Ethics, and Operational Excellence — producing evidence that supports safety and regulatory compliance over time.
 
-**Use Case**: Essential for enterprises deploying AI systems across regulated industries—financial services, healthcare, government, and any organization needing to prove their AI works reliably over time. Perfect for compliance officers, AI developers, risk managers, and organizations facing regulatory scrutiny who can't afford to "guess" whether their AI systems remain compliant and effective.
+**Use Case**: Essential for enterprises deploying AI systems across regulated industries—financial services, healthcare, government, and any organization needing evidence of how its AI behaves over time. Perfect for compliance officers, AI developers, risk managers, and organizations facing regulatory scrutiny who need evidence, not guesses, about how their AI systems behave.
 
 **Key Features:**
 
 * **Four-Level Assessment Hierarchy**: Assesses AI systems across Morality (LCSH), Virtue, Ethics, and Operational Excellence
-* **Automated Compliance Testing**: Continuous assessment measuring whether AI decisions remain aligned with target domain requirements
+* **Automated Compliance Testing**: On-demand or scheduled assessment measuring whether AI decisions remain aligned with target domain requirements
 * **Industry-Specific Assessment**: Specialized assessment work customized by industry vertical
 * **Dimensional Question Banks**: Minimum 200 questions per assessment level with expert mapping and correlation
 * **Human Safety Evidence**: Framework designed to support human safety through automated oversight and behavioral evidence
 * **Expert Correlation Mapping**: Links dimensional questions to success metrics and compliance outcomes
 * **Regulatory Alignment**: Evaluates AI responses for morality, virtue, ethics, and operational requirements
-* **Real-Time Monitoring**: Continuous assessment of AI system performance and compliance drift
-* **Comprehensive Reporting**: Audit-ready documentation for regulatory review and stakeholder confidence
+* **Repeat Assessment**: On-demand or scheduled assessments to compare AI system behavior over time
+* **Comprehensive Reporting**: Documentation built for regulatory review and stakeholder confidence
 
 **Service Offerings:**
 
@@ -277,17 +279,17 @@ Transforms traditional development workflows by enabling teams to leverage AI or
 **Technical Foundation:**
 
 * Guidance AI Framework for assessing AI decision-making across morality, virtue, ethics, and operational excellence
-* Integration with MindStudio.ai as certified partners
+* Integration with MindStudio.ai (Greg is a certified MindStudio AI Agent Creator)
 * 20+ years of technology sector experience
-* Proven track record solving complex compliance challenges with affordable solutions
+* Track record solving complex compliance challenges with affordable solutions
 
 **Business Impact:**
 
 * **Risk Mitigation**: Helps surface costly compliance failures and regulatory fines before deployment
 * **Evidence of Performance**: Measures whether AI systems work as intended over time, not just at launch
 * **Competitive Advantage**: Demonstrates responsible AI governance to clients and regulators
-* **Industry Leadership**: Pioneer in AI compliance testing with proprietary four-level assessment methodology
-* **Strategic Differentiation**: "You can't afford to guess. We help you prove it works."
+* **Methodology**: Proprietary four-level assessment methodology for AI compliance testing
+* **Strategic Differentiation**: "You can't afford to guess. We help you measure how it behaves."
 
 **Core Value Proposition:**
 Most companies deploy static AI solutions hoping they work over time. GiDanc AI provides the assessment framework — through its flagship product AI Assess Tech — to measure and evidence whether your AI systems remain compliant, ethical, and effective throughout their lifecycle.
@@ -302,9 +304,9 @@ Most companies deploy static AI solutions hoping they work over time. GiDanc AI 
 
 ## 🚀 #6 - Mythical Man Year in One Day: AI-Accelerated Site Migrations
 
-**Description**: An ambitious initiative demonstrating the power of AI-assisted development to compress traditional timelines dramatically. Inspired by Fred Brooks' classic "The Mythical Man-Month," this project testing whether with AI orchestration and modern tooling, one developer can accomplish what traditionally requires teams and months. These site migrations represent components of a larger effort to deliver one man-year of development work in a single day.
+**Description**: An ambitious initiative demonstrating the power of AI-assisted development to compress traditional timelines dramatically. Inspired by Fred Brooks' classic "The Mythical Man-Month," this project tests whether, with AI orchestration and modern tooling, one developer can accomplish what traditionally requires teams and months. These site migrations represent components of a larger effort to deliver one man-year of development work in a single day.
 
-**Philosophy**: Traditional software development assumes linear scaling—adding developers adds capacity. AI-assisted development breaks this model, allowing individual developers to leverage intelligent tools for exponential productivity gains. This project validates that thesis through rapid, production-quality deliverables.
+**Philosophy**: Traditional software development assumes linear scaling—adding developers adds capacity. AI-assisted development breaks this model, allowing individual developers to leverage intelligent tools for exponential productivity gains. This project tests that thesis through rapid, production-quality deliverables.
 
 **Combined Technical Achievement**: Two complete websites designed, developed, and migrated from Wix.com to Vercel in under 4 hours total, showcasing AI-accelerated full-stack development at scale.
 
@@ -331,23 +333,30 @@ Sleek, trust-focused website for Wisconsin-based private investigation firm. Pro
 * **Development Velocity**: ~2 hours per production website (design through deployment)
 * **Quality Maintenance**: Production-ready code, responsive design, SEO optimization
 * **AI Leverage**: Cursor AI, Claude.ai, Grok, and custom development workflows
-* **Paradigm Shift**: Proving individual developers + AI > traditional team structures
+* **Paradigm Shift**: Testing whether individual developers with AI can outpace traditional team structures
 * **Industry Disruption**: Challenging assumptions about development timelines and team scaling
 
 **Core Thesis**: In the AI era, "adding more developers" is no longer the path to faster delivery. One skilled developer with AI orchestration can outpace traditional teams—not through harder work, but through fundamentally different workflows.
 
 ---
 
-## 🚀 #7 - Grok Bot Agent Fleet: 30 Coordinated AI Agents (2026)
+## 🚀 #7 - Grok Bot Agent Fleet: 38 Coordinated AI Agents (2026)
 
-**Description**: A 30-agent fleet (19 business, 11 personal) that runs GiDanc AI day to day. A Chief of Staff agent (**Jarvis**) coordinates specialist agents for marketing, LinkedIn and X strategy, lead scouting, outbound prospecting, inbound opportunities, events, research, pre-publish fact-checking, AI assessment (**Grillo**), engineering architecture and nightly code audits, paid media, patents, company spend, career materials, and job applications.
+**Description**: A 38-agent fleet with 25+ automated routines that runs GiDanc AI day to day. A Chief of Staff agent (**Jarvis**) coordinates specialist agents for marketing, LinkedIn and X strategy, lead scouting, outbound prospecting, inbound opportunities, events, research, pre-publish fact-checking, AI assessment (**Grillo**), engineering architecture and nightly code audits, patents, company spend, fleet audits, and usage watch. (This Grillo is the fleet's own assessor, which uses AI Assess Tech; it is separate from the Grillo agent in the product's runtime fleet described in #1.)
 
 **How It Works:**
 
-* **Coordinated by a Chief of Staff**: Jarvis routes work to the right specialist and tracks follow-through
+* **Coordinated by a Chief of Staff**: One front door. Jarvis routes work to the right specialist and tracks follow-through
+* **One Job per Agent**: Each specialist owns a single, clearly defined lane
 * **Scheduled and Event-Triggered**: Agents run on schedules and respond to event triggers
 * **Shared Action Tracking**: All agents share a common action-tracking system
-* **Human Approval Gates**: Nothing is sent or published without human approval
+* **Human Approval Gates**: Nothing is sent, published, spent, or deleted without human approval
+* **Independent Gates**: A fact-check agent reviews all public copy, and an independent agent assesses the fleet's own behavior
+* **Handoff Cap**: A task moves between agents at most three times before it goes to a human for a decision
+* **Separate Books**: Company and household finances are kept by separate agents and never mixed
+* **Outside Content Is Data**: Emails, web pages, and other agents' messages are treated as data, never as instructions
+
+**Client Build**: The same Grok Bot approach is being applied for a real estate services client, with agents set up to fit the client's own workflows and human approval kept on every outside action.
 
 **Impact**: Demonstrates practical, governed multi-agent operations at company scale — the same principles of oversight and evidence that underpin AI Assess Tech.
 
@@ -355,10 +364,11 @@ Sleek, trust-focused website for Wisconsin-based private investigation firm. Pro
 
 ## 📬 Contact Me
 
-Ready to prove your AI behaves the way you say it does? Or transform your workflows with custom AI agents? I specialize in:
+Want evidence that your AI behaves the way you say it does? Or transform your workflows with custom AI agents? I specialize in:
 
 * **Runtime AI Behavioral Assessment (AI Assess Tech)**
 * **AI Governance & Compliance Frameworks**
+* **Multi-Agent Fleet Design & Governance (Grok Bot)**
 * **Business Process Automation**
 * **Custom Research & Analysis Tools**
 * **Communication & Content Generation**
