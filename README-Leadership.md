@@ -23,7 +23,7 @@ I lead in AI governance in two ways. I build the product that measures how deplo
   * **Built-in limits:** A task may move between agents at most three times before it comes back to me. Company and household finances are kept in separate books, and outside content (email, web pages, files) is treated as data, never as instructions.
   * **Oversight of the fleet itself:** A fleet-audit agent reviews structure and fit, and a usage-watch agent tracks weekly consumption and flags idle routines.
 * **Research and IP:** Three IEEE papers on AI governance and runtime behavioral assessment, and pending U.S. patent applications covering eight inventions in AI behavioral governance.
-* **Community:** Founding Chair of the Austin AI Alliance Projects Working Group, which works to make AI accessible to small businesses.
+* **Community:** Founding Chair of the Austin AI Alliance Projects Working Group, which works to make AI accessible to small businesses, and Director of Partnerships for the Texas AI Alliance, helping extend that work to Dallas, Houston, and San Antonio.
 
 ---
 
@@ -39,6 +39,7 @@ I lead in AI governance in two ways. I build the product that measures how deplo
 * Sole inventor on **pending U.S. patent applications** covering eight inventions assigned to GiDanc AI LLC, including nonprovisional application 19/783,950 and provisional applications 63/949,454, 63/985,442, and 63/988,410, spanning the LCSH framework, multi-agent assessment architecture, hierarchical ethics, compliance infrastructure, and the independent conscience agent
 * Deployed a six-agent runtime governance fleet (Jessie, Nole, Grillo, Noah, Sam, Mighty Mark) with constitutional separation of powers as a hard architectural constraint
 * Designed and operate a **38-agent Grok Bot fleet** with 25+ automated routines that runs the company day to day: a Chief of Staff agent coordinates specialist agents for marketing, LinkedIn and X, lead scouting, prospecting, research, fact-checking, AI assessment, engineering audits, patents, and company spend, with human approval before anything is sent, published, or spent
+* Started a **Grok Bot setup and engineering service for real estate agents and teams**, applying the same approval-gated Chief of Staff pattern to client work, with the first client setup running since December 2026
 * Authored **three IEEE papers** (2025 and 2026), including *"Yellow Brick Road to AGI"* and *"Responsible AI Horizons: A Multi-Dimensional Framework,"* both co-authored with Akshay Mittal and presented at IEEE ICAISET 2026
 * Defined the **"Competent Psychopath" problem** (AI that executes tasks efficiently while making unfair or harmful decisions invisibly) as the central category AI Assess Tech solves
 * Established runtime behavioral assessment, as distinct from training-time evaluation, as the platform's core differentiator, combining flight-plan trajectory monitoring, ethical dead-reckoning, constitutional separation of temporal authority, and hash-chained instrument integrity with an Ethereum-anchored question bank
