@@ -2,7 +2,7 @@
 
 ## Volunteer Leadership & Community Impact - Executive Summary
 
-Since 1985, Greg Spehar has shown a sustained commitment to volunteer leadership spanning professional development, nonprofit governance, youth mentorship, and community service. His volunteer portfolio combines technical expertise and servant leadership across diverse contexts, from serving as Finance VP for FACES Foundation and two-term PMI Portland Board Member (Outreach), to founding Chair of the Austin AI Alliance Projects Working Group, which works to make AI accessible to small businesses, and Director of Partnerships for the Texas AI Alliance. His service extends from local impact through youth soccer coaching and Toastmasters leadership to global outreach, including family participation in a medical mission to Acuña, Mexico. This consistent pattern of community engagement reflects core values of empowering underserved populations, building professional communities of practice, and modeling servant leadership across every career stage, from undergraduate engineering fraternity member to technology executive.
+Since 1985, Greg Spehar has shown a sustained commitment to volunteer leadership spanning professional development, nonprofit governance, youth mentorship, and community service. His volunteer portfolio combines technical expertise and servant leadership across diverse contexts, from serving as Finance VP for FACES Foundation and two-term PMI Portland Board Member (Outreach), to founding Chair of the Austin AI Alliance Projects Working Group, which works to make AI accessible to small businesses, and Director of Partnerships for the Texas AI Alliance. His service extends from local impact through youth soccer coaching and Toastmasters leadership to global outreach, including family participation in a medical mission to Acuña, Mexico, and Proyect Paella, a paella-making hobby that grew into a family project to teach and share the dish at home and abroad. This consistent pattern of community engagement reflects core values of empowering underserved populations, building professional communities of practice, and modeling servant leadership across every career stage, from undergraduate engineering fraternity member to technology executive.
 
 ## **Texas AI Alliance - Director of Partnerships**
 **Texas | 2026 - Present**
@@ -28,6 +28,15 @@ Participated as a family in a medical mission trip to Acuña, Mexico with Humbly
 Founded and chair the Projects Working Group for Austin AI Alliance (austin-ai.org), a community organization advancing responsible AI adoption. Initiated and defined the MVP for onboarding and staging Alliance Projects. Lead CoAIch AI project development, including AI Service Specifications and Core Service Infrastructure design, planned to support 60+ AI services for small and medium-sized companies across a wide range of business needs.
 
 **Key Contribution:** Turned grassroots AI interest into a structured project delivery framework, giving underserved small and medium businesses in the Austin region a systematic path to adopting AI.
+
+---
+
+## **Proyect Paella - Project Leader & Paella Master**
+**United States & Peru | 2017 - Present**
+
+Making paella is a longtime hobby that grew into Proyect Paella, the Spehar family's project to teach people how to make it and share it with the communities they visit. The family built the project around cooking, travel, and community service, with a goal of donating to a local cause for each video. Has cooked more than 120 paellas, including a vegan paella for a family reunion in Iowa and one in Lima, Peru, made in a La Caja China roasting box. Family members coordinate travel and cultural outreach and document each cook, and the project shares its method, videos, and travels at [proyectpaella.com](https://proyectpaella.com).
+
+**Key Contribution:** Turned a personal hobby into a shared teaching project that uses food to bring friends, families, and communities together, with service to the community as one of its founding aims.
 
 ---
 
