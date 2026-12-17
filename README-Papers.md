@@ -73,6 +73,34 @@ Enterprises increasingly run portfolios of dozens to hundreds of deployed AI sys
 
 ---
 
+## 🧭 The Transaction Point Series (2026, In Development)
+
+Most AI projects start by choosing a tool. This three-paper series starts at the Transaction Point, the moment a process commits money, legal rights, or liability, and works backward to decide what AI should do and what people should keep.
+
+### Paper 1. Working Backward from the Transaction Point: A Role Framework for AI-Enabled Work
+
+Copyright ©2026 GiDanc AI LLC — **Co-authored with Anne Marie Spehar**
+
+This paper proposes a framework for planning AI-enabled work backward from the point where a process commits money, legal rights, or liability. It describes jobs by the decisions and responsibilities people keep, not by the tools they use, and works through a financed home purchase in Texas to show where AI can speed up the work and where it can't. The framework is a proposal to test, not a finding: the paper states eight propositions and how research could support or reject each one.
+
+**Key Contribution:** Shifts the planning question from "Which AI tool should we buy?" to "Where does this process commit, and who is accountable there?"
+
+**Status:** Full draft written; in internal review before submission.
+
+### Paper 2. Redesigning a Process Backward from Its Transaction Point (working topic)
+
+Turns the Paper 1 framework into a method an analyst can follow, moving a business process from how it runs today to how it should run when AI agents do part of the work.
+
+**Status:** In process.
+
+### Paper 3. How People Move into the New Roles (working topic)
+
+Takes up the question Paper 1 leaves open: how people step into the roles the framework describes, and how leaders explain that change to the people it affects.
+
+**Status:** Outline.
+
+---
+
 ## 📚 Working & Published Papers
 
 ### 5. AI-Ready Data Governance: A Federated Operating Model for Mid-Sized Companies
