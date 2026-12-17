@@ -43,6 +43,7 @@ Flagship Inventory: Core expertise in delivered solutions:
 
 * **AI Assess Tech**: Runtime behavioral governance and assessment platform for deployed AI systems. Measures deployed AI behavior on demand, on a schedule, or via SDK across four dimensions — Lying, Cheating, Stealing, Harm (LCSH) — using a 120-question psychometric framework with locked, publicly checkable question sets and moment-in-time behavioral attestation. Targets the "Competent Psychopath" problem: AI that executes tasks efficiently while making unfair or harmful decisions invisibly. Pending U.S. patent applications covering eight inventions, including nonprovisional 19/783,950. [AI Assess Tech](https://aiassesstech.com)
 * **Grok Bot Production Fleet**: A 38-agent fleet running GiDanc AI day to day through a single Chief of Staff front door, specialist lanes (research, patents, outbound, LinkedIn/X, separate company and household finance books, GitHub, and community alliance ops), and 25+ scheduled routines. Built with an independent pre-publish fact-check gate, an independent fleet behavioral assessor, a dedicated bot builder, weekly usage governance, a 3-handoff escalation cap, and strict human approval before any send or spend — applying the same governance discipline behind AI Assess Tech to a live operating company and client setups.
+* **Grok Bot for Realty**: Setup and engineering services that help real estate agents and teams start their own governed Grok Bot assistants, then automate more of the busywork around email, calendar, CRM, and deal deadlines. The bots read, look things up, and draft; a person approves anything a client sees. First client setup running since December 2026.
 * **CashCanvas**: A household finance app with AI at its core, which one of the fleet agents runs on. [CashCanvas](https://www.cashcanvas.us/)
 * **LoanOfficer Home Screen MCP Integration**: AI MCP POC: Agricultural lending platform with AI-powered risk assessment, tech stack (Node.js, React, etc.), impact metrics, and links.
 * **VibeCoder**: AI-powered development platform with multi-AI orchestration, VibeCoding methodology, key features, tech stack, and links. [MyVIBECoder](https://myvibecoder.us)
@@ -65,6 +66,12 @@ Flagship Inventory: Core expertise in delivered solutions:
 **IEEE-Format Manuscript (Available Upon Request):**
 
 * **"A Canary for Deployed AI: Preregistered Multi-Stage Validation of LCSH, a Deployment-Level LLM Behavioral Screen for Recurrent Enterprise Risk Attestation" (2026)** — In preparation for IEEE submission. Reports a preregistered, cryptographically locked test protocol for the 120-item LCSH instrument behind AI Assess Tech, with every registered outcome reported, including failures. *Available upon request.*
+
+**The Transaction Point Series (2026, In Development):** Three papers on dividing work between people and AI, starting from the moment a process commits money, legal rights, or liability.
+
+* **Paper 1: "Working Backward from the Transaction Point: A Role Framework for AI-Enabled Work"** — Co-authored with Anne Marie Spehar. Full draft written; in internal review.
+* **Paper 2: Redesigning a process backward from its Transaction Point** — In process.
+* **Paper 3: How people move into the new roles** — Outline stage.
 
 **Published Papers:**
 
@@ -99,10 +106,11 @@ Flagship Inventory: Core expertise in delivered solutions:
 
 <https://github.com/spar65/spehar-portfolio/blob/main/README-Volunteer.md>
 
-**Description:** Greg Spehar has shown a sustained commitment since 1985 to volunteer leadership spanning professional development, nonprofit governance, youth mentorship, and community service. His volunteer portfolio combines technical expertise and servant leadership across diverse contexts—from serving as Finance VP for FACES Foundation and two-term PMI Portland Board Member (Outreach), to founding Chair of the Austin AI Alliance Projects Working Group, which works to make AI accessible to small businesses.
+**Description:** Greg Spehar has shown a sustained commitment since 1985 to volunteer leadership spanning professional development, nonprofit governance, youth mentorship, and community service. His volunteer portfolio combines technical expertise and servant leadership across diverse contexts—from serving as Finance VP for FACES Foundation and two-term PMI Portland Board Member (Outreach), to founding Chair of the Austin AI Alliance Projects Working Group, which works to make AI accessible to small businesses, and Director of Partnerships for the Texas AI Alliance, which is taking that community model to Dallas, Houston, and San Antonio.
 
 **Inventory:**
 
+* **Texas AI Alliance** - Director of Partnerships (2026-Present)
 * **Humbly We Serve 513** - Medical Mission Volunteer (2025)
 * **Austin AI Alliance** - Chair, Projects Working Group (2023-Present)
 * **Westside Soccer Club** - Head Coach (2017)
@@ -142,6 +150,8 @@ Flagship Inventory: Core expertise in delivered solutions:
 * **Governed Architecture:** Independent pre-publish fact-check gate (`Tess`), independent fleet behavioral assessor (`Grillo`), dedicated bot/prompt builder (`Dr Eggbot`), weekly usage watch (`Warden`), and a 3-handoff escalation cap.
 * **Hard Controls:** Human approval required before any external email, post, spend, or calendar commitment; strict separation of company vs. household financial books; untrusted-content defense against prompt injection.
 * **Live Integrations & Consulting:** Connected via MCP across Gmail, Google Calendar, GitHub, Slack, Notion, Finance/Plaid, X, and CashCanvas — and now adapted into approval-gated Chief of Staff setups for small-business clients.
+
+**Client Service — Grok Bot for Realty:** Guided setup, month-one check-ins, and engineering services for real estate agents and teams, from a first AI chief of staff through custom workflow automation.
 
 **Paid MindStudio Agent Inventory**
 The following are MindStudio agents paid for by a customer:
@@ -230,15 +240,17 @@ I'm Greg Spehar, **Founder and President of GiDanc AI LLC, building AI Assess Te
 
 I run GiDanc AI full-time with a governed **38-agent Grok Bot fleet** and 25+ automated routines. A single Chief of Staff agent coordinates domain specialists, independent fact-check and behavioral-assessment gates review outputs, and human approval is required before anything goes out or spends money.
 
-Alongside founding work, I'm a MindStudio Level 3 Certified AI Agent Developer and seasoned technology leader with 20+ years of experience spanning AI implementation, enterprise program management, and digital transformation. I serve as Chair of Projects at Austin AI Alliance. I was Senior Program Manager at Farm Credit Bank of Texas from November 2020 to October 2026, after two years there as a contractor, and have been full-time at GiDanc AI since October 2026.
+Alongside founding work, I'm a MindStudio Level 3 Certified AI Agent Developer and seasoned technology leader with 20+ years of experience spanning AI implementation, enterprise program management, and digital transformation. I serve as Chair of Projects at Austin AI Alliance and Director of Partnerships for the Texas AI Alliance. I was Senior Program Manager at Farm Credit Bank of Texas from November 2020 to October 2026, after two years there as a contractor, and have been full-time at GiDanc AI since October 2026.
 
 **Current Focus:**
 
 * **AI Assess Tech** — Runtime behavioral governance for deployed AI ([aiassesstech.com](https://aiassesstech.com))
 * **Grok Bot Production Fleet** — 38-agent governed fleet (25+ routines, independent review gates, MCP integrations, and strict human approval controls) running the company day to day and adapted for client setups
+* **Grok Bot for Realty** — Setup and engineering services for real estate agents and teams, with human approval on everything a client sees
 * **Pending U.S. Patent Applications** — Including nonprovisional 19/783,950; eight inventions covering LCSH framework, multi-agent assessment, hierarchical ethics, compliance infrastructure, conscience agent
 * **Three IEEE Papers (2025-2026)** — "Yellow Brick Road to AGI" and "Responsible AI Horizons: A Multi-Dimensional Framework" (both with Akshay Mittal, presented at IEEE ICAISET 2026), and "AI-Ready Data Governance" (IEEE ICCA 2025)
 * **"A Canary for Deployed AI" (2026)** — IEEE-format manuscript on the preregistered study of LCSH, in preparation for submission; available upon request
+* **The Transaction Point Series (2026)** — Three papers on where AI speeds up work and where people stay accountable; Paper 1 drafted, Paper 2 in process, Paper 3 in outline
 
 **Core Certifications:**
 
@@ -273,6 +285,7 @@ Alongside founding work, I'm a MindStudio Level 3 Certified AI Agent Developer a
 Want evidence that your AI behaves the way you say it does — or a governed multi-agent fleet that runs your operations safely? I specialize in:
 
 * **Multi-Agent Fleet Design & Governance (Grok Bot & MCP)**
+* **Grok Bot Setup & Engineering Services for Realty Teams**
 * **Runtime AI Behavioral Assessment (AI Assess Tech)**
 * **AI Governance Frameworks**
 * **AI Agent Development & Deployment**
