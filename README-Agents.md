@@ -17,7 +17,7 @@ For the full architecture diagram, governance rules, and anonymized client-setup
 - **Independent review gates.** Tess independently fact-checks public copy before anything ships; Grillo independently assesses fleet behavior (distinct from the Grillo agent inside the AI Assess Tech product).
 - **Operational discipline.** Dr Eggbot builds and maintains bot prompts; Warden tracks weekly usage and flags quiet routines; Mason audits fleet fit; a 3-handoff cap stops agent loops and escalates directly to me.
 - **Hard data and privacy walls.** Company spend (Tally) and household finance (Ledger) run on strictly separate books, private personal lanes stay out of shared views, and all external content is treated as untrusted data to defend against prompt injection.
-- **Client-ready pattern.** The same approval-gated Chief of Staff architecture is now being adapted for small-business consulting setups (such as an approval-only executive inbox and briefing assistant for a real estate team).
+- **Client-ready pattern.** The same approval-gated Chief of Staff architecture is now being adapted for small-business clients, starting with real estate (see Grok Bot for Realty below).
 
 ### Business & Governance Agents (GiDanc AI / AI Assess Tech & Alliance Ops)
 | # | Agent | Role |
@@ -48,6 +48,29 @@ For the full architecture diagram, governance rules, and anonymized client-setup
 
 ### Personal & Household Agents (Separate Private Lane)
 A separate set of private assistants covering household finance (on CashCanvas), personal email triage, family administration, meal planning, recipes, vehicle maintenance, alumni reconnection, scholarships, and trip packing — built on the exact same approval and privacy rules, with sensitive personal details kept out of shared views.
+
+---
+
+## 🏡 Grok Bot for Realty: Client Setup and Engineering
+
+I help real estate agents and teams start their own Grok Bot assistants, then engineer the workflows that take more busywork off their plates. The starter setup has three bots:
+
+| Bot | Role |
+|---|---|
+| **Chief of Staff** | Reads email and calendar, writes morning and evening briefings, and keeps the action list |
+| **Usage Watch** | Checks usage against the plan every morning |
+| **Bot Builder** | Creates a new bot when the agent needs one |
+
+**Use Case**: Real estate agents and team leads who want less time on inbox, calendar, and CRM busywork and more time with clients.
+
+**Key Features:**
+- Guided one-on-one setup, with check-ins through the first month
+- Draft-only by default: nothing goes to a client until a person approves it
+- Bots never sign in to the MLS, never place AI voice calls, and never write contract language
+- Agents sign in themselves and keep their own passwords
+- Engineering services for what comes next: lead-reply drafts, contract deadline tracking, seller updates, and custom integrations
+
+**Status**: First client setup running since December 2026. For service levels and guardrails, see [#8 on the Projects page](https://github.com/spar65/spehar-portfolio/blob/main/README-Projects.md).
 
 ---
 
@@ -476,7 +499,7 @@ The following agents were paid for by a customer:
 
 ## 📊 About Me
 
-I'm Greg Spehar, Founder & President of GiDanc AI LLC and creator of AI Assess Tech. I design, govern, and operate multi-agent AI fleets in production, bringing 20+ years of enterprise program management and AI implementation experience to make them work reliably in the real world. I also serve as Chair of Projects at Austin AI Alliance.
+I'm Greg Spehar, Founder & President of GiDanc AI LLC and creator of AI Assess Tech. I design, govern, and operate multi-agent AI fleets in production, bringing 20+ years of enterprise program management and AI implementation experience to make them work reliably in the real world. I also serve as Chair of Projects at Austin AI Alliance and Director of Partnerships for the Texas AI Alliance.
 
 **Certifications:**  
 - MindStudio Level 3 Certified (2024, 2025)  
@@ -497,6 +520,7 @@ I'm Greg Spehar, Founder & President of GiDanc AI LLC and creator of AI Assess T
 
 Ready to put a governed team of AI agents to work? I build tailored solutions for:  
 - **Multi-agent operations (Chief-of-Staff fleets with human approval gates)**  
+- **Grok Bot setup and engineering services for realty teams**  
 - **Business process automation (MCP + workflow routines)**  
 - **Custom research, briefing, and compliance-watch agents**  
 - **Communication and content pipelines with independent fact-checking**  
