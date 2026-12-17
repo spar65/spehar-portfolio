@@ -1,6 +1,6 @@
 # 🧠 Greg Spehar's AI Solutions Portfolio
 
-**Founder of AI Assess Tech | Certified MindStudio AI Agent Creator | Chair of Projects, Austin AI Alliance**
+**Founder of AI Assess Tech | Certified MindStudio AI Agent Creator | Chair of Projects, Austin AI Alliance | Director of Partnerships, Texas AI Alliance**
 
 I specialize in building enterprise-grade AI solutions that deliver measurable business impact. My current flagship work is **AI Assess Tech** — the runtime behavioral governance and assessment platform for deployed AI systems. Alongside that, I bring 30+ production MindStudio AI agents deployed, a 38-agent Grok Bot fleet with 25+ automated routines that runs GiDanc AI day to day, and expertise spanning financial services, software development, and enterprise operations, transforming complex business challenges into intelligent, automated, and *governable* solutions.
 
@@ -68,6 +68,12 @@ A 38-agent fleet with 25+ automated routines that runs GiDanc AI day to day. A C
 
 Tech: Grok Bot agents, scheduled and event-triggered workflows, shared action tracking, human-approval gates, independent fact-check and assessment gates
 Impact: Day-to-day company operations run by coordinated agents, with human approval before anything is sent, published, spent, or deleted
+
+**8. Grok Bot for Realty: Setup and Engineering Services (2026)**
+Helps real estate agents and teams start their own governed Grok Bot assistants, then engineers the workflows that take more busywork off their plates. The bots read, look things up, and draft; a person approves anything a client sees.
+
+Tech: Grok Bot, Gmail, Google Calendar and Google Drive connectors, MCP connections, scheduled briefings, human-approval gates
+Impact: First client setup running since December 2026, with an AI chief of staff delivering morning and evening briefings
 
 ---
 
@@ -356,9 +362,40 @@ Sleek, trust-focused website for Wisconsin-based private investigation firm. Pro
 * **Separate Books**: Company and household finances are kept by separate agents and never mixed
 * **Outside Content Is Data**: Emails, web pages, and other agents' messages are treated as data, never as instructions
 
-**Client Build**: The same Grok Bot approach is being applied for a real estate services client, with agents set up to fit the client's own workflows and human approval kept on every outside action.
+**Client Service**: The same Grok Bot approach is now offered to real estate agents and teams, with human approval kept on every outside action. See #8 below.
 
 **Impact**: Demonstrates practical, governed multi-agent operations at company scale — the same principles of oversight and evidence that underpin AI Assess Tech.
+
+---
+
+## 🚀 #8 - Grok Bot for Realty: Setup and Engineering Services (2026)
+
+**Description**: Inbox, calendar, and CRM busywork takes real estate agents away from their clients. This service gets an agent or team started with their own Grok Bot assistants, then builds the automations that go further. It applies the approval-gated Chief of Staff pattern from GiDanc AI's own fleet (#7) to a realty business.
+
+**How an Agent Gets Started:**
+
+* **Before the Call**: The agent signs up and signs in on their own computer. Their answers about role, briefing times, and accounts are used to tailor the bots ahead of time
+* **Guided Setup Session**: We connect email, calendar, and Drive, then build three bots in a set order: a bot builder, a chief of staff, and a usage watch. We set up the daily briefings and test them before the call ends
+* **First Month**: Check-ins the next morning, in the first few days, at week one, and at day 30 confirm that everything runs and decide what to add next
+
+**Three Levels of Service:**
+
+| Level | What the team gets |
+|---|---|
+| **1. Start** | Morning email and calendar briefings, lead summaries before calls, and first drafts of listing copy, emails, and social posts |
+| **2. Automate** | Engineered workflows: draft replies to new leads, a contract deadline tracker, a daily "who needs you" list, and weekly seller updates |
+| **3. Build** | A custom system connecting the team's CRM, email, transaction files, and licensed MLS data, with rule checks and a record of every approval |
+
+**Guardrails:**
+
+* **People Approve**: Nothing goes to a client until a person approves it
+* **No MLS Logins**: Bots never sign in to the MLS. MLS data comes only through a licensed feed or an approved connection
+* **No AI Voice Calls**: And no texts to anyone who hasn't opted in
+* **No Contract Language**: Bots don't write contract terms or explain them to clients
+* **Reviewed Copy**: A person checks listing and marketing copy against fair housing and Texas Real Estate Commission (TREC) advertising rules before it is published
+* **Passwords Stay with the Agent**: Agents sign in themselves on their own computers. Our rule is not to ask for, type, or store a client's password
+
+**Status**: The first client setup has been running since December 2026, with a chief of staff, a usage watch, and a bot builder. Levels 2 and 3 are scoped with each client after a pilot.
 
 ---
 
@@ -369,6 +406,7 @@ Want evidence that your AI behaves the way you say it does? Or transform your wo
 * **Runtime AI Behavioral Assessment (AI Assess Tech)**
 * **AI Governance & Compliance Frameworks**
 * **Multi-Agent Fleet Design & Governance (Grok Bot)**
+* **Grok Bot Setup & Engineering Services for Realty Teams**
 * **Business Process Automation**
 * **Custom Research & Analysis Tools**
 * **Communication & Content Generation**
