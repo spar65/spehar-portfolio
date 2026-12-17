@@ -113,6 +113,7 @@ Flagship Inventory: Core expertise in delivered solutions:
 * **Texas AI Alliance** - Director of Partnerships (2026-Present)
 * **Humbly We Serve 513** - Medical Mission Volunteer (2025)
 * **Austin AI Alliance** - Chair, Projects Working Group (2023-Present)
+* **Proyect Paella** - Project Leader & Paella Master, family cooking and community project (2017-Present) proyectpaella.com
 * **Westside Soccer Club** - Head Coach (2017)
 * **PMI Portland Chapter** - Board Member, Outreach (2007-2008, 2016-2017)
 * **FACES Foundation** - Board Member & Finance VP (2012)
